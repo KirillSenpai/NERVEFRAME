@@ -1,0 +1,21 @@
+[package]
+name = "nerveframe-quest-ui-tests"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "MIT OR Apache-2.0"
+
+[workspace]
+
+[lib]
+path = "tests.rs"
+doctest = false
+
+[dev-dependencies]
+anyhow = "1"
+glam = "=0.34.2"
+openxr = { version = "=0.22.0", default-features = false, features = ["loaded"] }
+serde_json = "=1.0.154"
+openstreamxr-protocol = { path = "../../crates/stream-protocol", features = ["lan"] }
+openstreamxr-desktop-control = { path = "../../crates/desktop-control" }
+openstreamxr-desktop-interaction = { path = "../../crates/desktop-interaction" }

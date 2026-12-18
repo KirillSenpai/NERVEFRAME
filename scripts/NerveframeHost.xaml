@@ -1,0 +1,721 @@
+<!-- SPDX-License-Identifier: MIT OR Apache-2.0 -->
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="NERVEFRAME Host" Width="1080" Height="774" MinWidth="892" MinHeight="570"
+        WindowStartupLocation="CenterScreen" Background="#09131F" Foreground="#F3FAFF"
+        FontFamily="Segoe UI" FontSize="14" TextOptions.TextFormattingMode="Display"
+        UseLayoutRounding="True" SnapsToDevicePixels="True">
+    <Window.Resources>
+        <DrawingImage x:Key="HostBadge">
+            <DrawingImage.Drawing>
+                <DrawingGroup>
+                    <GeometryDrawing Brush="#0D1B29" Geometry="M4,0 H28 L32,4 V28 L28,32 H4 L0,28 V4Z"/>
+                    <GeometryDrawing Brush="#63DDFF" Geometry="M2,26 L7,6 H12 L7,26Z M10,6 H14 L22,20 L21,26 H18 L9,10Z M18,26 L23,9 H28 L23,26Z"/>
+                    <GeometryDrawing Brush="#DFFBFF" Geometry="M24,7 L25,4 H27 L26,7Z M28,7 L29,4 H31 L30,7Z"/>
+                </DrawingGroup>
+            </DrawingImage.Drawing>
+        </DrawingImage>
+        <SolidColorBrush x:Key="Ice" Color="#63DDFF"/>
+        <SolidColorBrush x:Key="Bright" Color="#F3FAFF"/>
+        <SolidColorBrush x:Key="Muted" Color="#A8BBD0"/>
+        <SolidColorBrush x:Key="Edge" Color="#273D51"/>
+        <Style TargetType="TextBlock">
+            <Setter Property="TextWrapping" Value="Wrap"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="Title">
+            <Setter Property="FontSize" Value="29"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="Label">
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="Hint">
+            <Setter Property="Foreground" Value="{StaticResource Muted}"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="LineHeight" Value="19"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+        </Style>
+        <Style TargetType="TextBlock" x:Key="Caption">
+            <Setter Property="Foreground" Value="#8FA9C0"/>
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Margin" Value="0,0,0,9"/>
+        </Style>
+        <Style TargetType="Border" x:Key="Card">
+            <Setter Property="Background" Value="#101E2E"/>
+            <Setter Property="BorderBrush" Value="#253B50"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Padding" Value="21,17"/>
+            <Setter Property="CornerRadius" Value="9"/>
+            <Setter Property="Margin" Value="0,0,0,14"/>
+        </Style>
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="#192F43"/>
+            <Setter Property="Foreground" Value="#E4F6FF"/>
+            <Setter Property="BorderBrush" Value="#38566B"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Padding" Value="16,9"/>
+            <Setter Property="MinHeight" Value="38"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="Box" CornerRadius="5" BorderThickness="1"
+                                Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Box" Property="BorderBrush" Value="#CAFAFF"/>
+                            </Trigger>
+                            <Trigger Property="IsKeyboardFocused" Value="True">
+                                <Setter TargetName="Box" Property="BorderBrush" Value="White"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="Box" Property="Opacity" Value=".72"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="Box" Property="Opacity" Value=".46"/>
+                                <Setter Property="Cursor" Value="Arrow"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style TargetType="Button" x:Key="Main" BasedOn="{StaticResource {x:Type Button}}">
+            <Setter Property="Background" Value="{StaticResource Ice}"/>
+            <Setter Property="Foreground" Value="#062638"/>
+            <Setter Property="BorderBrush" Value="#89E8FF"/>
+            <Setter Property="MinHeight" Value="44"/>
+            <Setter Property="Padding" Value="22,10"/>
+        </Style>
+        <Style TargetType="RadioButton">
+            <Setter Property="Background" Value="#0B1825"/>
+            <Setter Property="Foreground" Value="{StaticResource Muted}"/>
+            <Setter Property="BorderBrush" Value="#294055"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="MinHeight" Value="36"/>
+            <Setter Property="Padding" Value="12,7"/>
+            <Setter Property="Margin" Value="0,0,5,0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="RadioButton">
+                        <Border x:Name="Box" Background="{TemplateBinding Background}" Padding="{TemplateBinding Padding}"
+                                BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="1" CornerRadius="5">
+                            <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter Property="Foreground" Value="{StaticResource Ice}"/>
+                                <Setter TargetName="Box" Property="Background" Value="#12384B"/>
+                                <Setter TargetName="Box" Property="BorderBrush" Value="#489BB7"/>
+                            </Trigger>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Box" Property="BorderBrush" Value="#5FD7FC"/>
+                            </Trigger>
+                            <Trigger Property="IsKeyboardFocused" Value="True">
+                                <Setter TargetName="Box" Property="BorderBrush" Value="White"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="Box" Property="Opacity" Value=".62"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style TargetType="RadioButton" x:Key="Nav" BasedOn="{StaticResource {x:Type RadioButton}}">
+            <Setter Property="Margin" Value="0,3"/>
+            <Setter Property="Padding" Value="16,13"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="RadioButton">
+                        <Grid>
+                            <Border x:Name="Row" Background="Transparent" CornerRadius="6" Padding="{TemplateBinding Padding}">
+                                <ContentPresenter VerticalAlignment="Center"/>
+                            </Border>
+                            <Border x:Name="Marker" Background="Transparent" CornerRadius="1" Width="3" Height="20" HorizontalAlignment="Left"/>
+                        </Grid>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Row" Property="Background" Value="#17293B"/>
+                            </Trigger>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="Row" Property="Background" Value="#143249"/>
+                                <Setter TargetName="Marker" Property="Background" Value="{StaticResource Ice}"/>
+                                <Setter Property="Foreground" Value="{StaticResource Ice}"/>
+                            </Trigger>
+                            <Trigger Property="IsKeyboardFocused" Value="True">
+                                <Setter TargetName="Row" Property="BorderBrush" Value="#B4E7FF"/>
+                                <Setter TargetName="Row" Property="BorderThickness" Value="1"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style TargetType="CheckBox">
+            <Setter Property="Foreground" Value="{StaticResource Bright}"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Padding" Value="9,0"/>
+            <Setter Property="MinHeight" Value="30"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="CheckBox">
+                        <DockPanel>
+                            <Border x:Name="Box" Width="34" Height="19" CornerRadius="10" VerticalAlignment="Center"
+                                    Background="#26394C" BorderBrush="#4E657B" BorderThickness="1">
+                                <Ellipse x:Name="Knob" Width="11" Height="11" Fill="#AEC0CF" Margin="3,0" HorizontalAlignment="Left"/>
+                            </Border>
+                            <ContentPresenter VerticalAlignment="Center" Margin="{TemplateBinding Padding}"/>
+                        </DockPanel>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="Box" Property="Background" Value="#1B4F63"/>
+                                <Setter TargetName="Box" Property="BorderBrush" Value="#55BFDE"/>
+                                <Setter TargetName="Knob" Property="Fill" Value="{StaticResource Ice}"/>
+                                <Setter TargetName="Knob" Property="HorizontalAlignment" Value="Right"/>
+                            </Trigger>
+                            <Trigger Property="IsKeyboardFocused" Value="True">
+                                <Setter TargetName="Box" Property="BorderBrush" Value="White"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter Property="Opacity" Value=".6"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style TargetType="ComboBoxItem">
+            <Setter Property="Foreground" Value="#E4F6FF"/>
+            <Setter Property="Padding" Value="11,8"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ComboBoxItem">
+                        <Border x:Name="Item" Padding="{TemplateBinding Padding}" Background="#112638">
+                            <ContentPresenter/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsSelected" Value="True">
+                                <Setter TargetName="Item" Property="Background" Value="#194459"/>
+                            </Trigger>
+                            <Trigger Property="IsHighlighted" Value="True">
+                                <Setter TargetName="Item" Property="Background" Value="#285C76"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value=".4"/></Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style TargetType="ComboBox">
+            <Setter Property="Foreground" Value="#EAF8FF"/>
+            <Setter Property="Padding" Value="10,8"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="MinHeight" Value="38"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ComboBox">
+                        <Grid>
+                            <Border x:Name="Frame" BorderThickness="1" BorderBrush="#35566C" Background="#0B1825" CornerRadius="5"/>
+                            <ToggleButton Focusable="False" ClickMode="Press"
+                                IsChecked="{Binding IsDropDownOpen, RelativeSource={RelativeSource TemplatedParent}, Mode=TwoWay}">
+                                <ToggleButton.Template>
+                                    <ControlTemplate TargetType="ToggleButton">
+                                        <Border Background="Transparent">
+                                            <Path Stroke="#88DDF3" StrokeThickness="1.5" HorizontalAlignment="Right"
+                                                  VerticalAlignment="Center" Margin="0,0,14,0" Data="M0,0 L5,5 10,0"/>
+                                        </Border>
+                                    </ControlTemplate>
+                                </ToggleButton.Template>
+                            </ToggleButton>
+                            <ContentPresenter x:Name="Selection" IsHitTestVisible="False" VerticalAlignment="Center"
+                                Content="{TemplateBinding SelectionBoxItem}" Margin="12,0,34,0"
+                                ContentTemplate="{TemplateBinding SelectionBoxItemTemplate}"
+                                ContentTemplateSelector="{TemplateBinding ItemTemplateSelector}"/>
+                            <TextBox x:Name="PART_EditableTextBox" Visibility="Hidden" BorderThickness="0" Margin="10,0,34,0"
+                                     IsReadOnly="{TemplateBinding IsReadOnly}" VerticalContentAlignment="Center"
+                                     Background="Transparent" Foreground="#EAF8FF" CaretBrush="#63DDFF"/>
+                            <Popup x:Name="PART_Popup" Placement="Bottom" Focusable="False"
+                                   IsOpen="{TemplateBinding IsDropDownOpen}" AllowsTransparency="True">
+                                <Border Background="#112638" BorderBrush="#3A637A" BorderThickness="1" CornerRadius="5"
+                                        Padding="3" MinWidth="{Binding ActualWidth, RelativeSource={RelativeSource TemplatedParent}}">
+                                    <ScrollViewer MaxHeight="{TemplateBinding MaxDropDownHeight}" HorizontalScrollBarVisibility="Disabled">
+                                        <ItemsPresenter/>
+                                    </ScrollViewer>
+                                </Border>
+                            </Popup>
+                        </Grid>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsEditable" Value="True">
+                                <Setter TargetName="Selection" Property="Visibility" Value="Hidden"/>
+                                <Setter TargetName="PART_EditableTextBox" Property="Visibility" Value="Visible"/>
+                            </Trigger>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Frame" Property="BorderBrush" Value="#65DFFF"/>
+                            </Trigger>
+                            <Trigger Property="IsKeyboardFocusWithin" Value="True">
+                                <Setter TargetName="Frame" Property="BorderBrush" Value="#B2F0FF"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value=".5"/></Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style x:Key="BareTrackButton" TargetType="RepeatButton">
+            <Setter Property="Focusable" Value="False"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="RepeatButton">
+                        <Border Background="Transparent">
+                            <Border CornerRadius="2" VerticalAlignment="Center" Height="4" Background="{TemplateBinding Background}"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style TargetType="Slider">
+            <Setter Property="Height" Value="25"/>
+            <Setter Property="IsMoveToPointEnabled" Value="True"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Slider">
+                        <Grid Background="Transparent">
+                            <Track x:Name="PART_Track">
+                                <Track.DecreaseRepeatButton>
+                                    <RepeatButton Command="Slider.DecreaseLarge" Style="{StaticResource BareTrackButton}" Background="#63DDFF"/>
+                                </Track.DecreaseRepeatButton>
+                                <Track.IncreaseRepeatButton>
+                                    <RepeatButton Command="Slider.IncreaseLarge" Style="{StaticResource BareTrackButton}" Background="#2B495F"/>
+                                </Track.IncreaseRepeatButton>
+                                <Track.Thumb>
+                                    <Thumb Width="14" Cursor="Hand"><Thumb.Template><ControlTemplate TargetType="Thumb">
+                                        <Ellipse VerticalAlignment="Center" Height="14" Fill="#E3F8FF" Stroke="#63DDFF" StrokeThickness="2"/>
+                                    </ControlTemplate></Thumb.Template></Thumb>
+                                </Track.Thumb>
+                            </Track>
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style TargetType="ScrollBar">
+            <Setter Property="Width" Value="10"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ScrollBar">
+                        <Track x:Name="PART_Track" IsDirectionReversed="True" Orientation="Vertical">
+                            <Track.DecreaseRepeatButton>
+                                <RepeatButton Command="ScrollBar.PageUpCommand" Background="Transparent" Style="{StaticResource BareTrackButton}"/>
+                            </Track.DecreaseRepeatButton>
+                            <Track.IncreaseRepeatButton>
+                                <RepeatButton Command="ScrollBar.PageDownCommand" Background="Transparent" Style="{StaticResource BareTrackButton}"/>
+                            </Track.IncreaseRepeatButton>
+                            <Track.Thumb>
+                                <Thumb><Thumb.Template><ControlTemplate TargetType="Thumb">
+                                    <Border CornerRadius="3" Width="6" Background="#385A72"/>
+                                </ControlTemplate></Thumb.Template></Thumb>
+                            </Track.Thumb>
+                        </Track>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+    <Grid Background="#09131F">
+        <Grid.ColumnDefinitions><ColumnDefinition Width="222"/><ColumnDefinition/></Grid.ColumnDefinitions>
+        <Border Grid.Column="0" Background="#0D1B29" BorderBrush="#22364A" BorderThickness="0,0,1,0">
+            <Grid Margin="14,24,14,20">
+                <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+                <StackPanel Margin="11,3,0,35" Orientation="Horizontal">
+                    <Viewbox Width="37" Height="33" Margin="0,0,11,0">
+                        <Canvas Width="40" Height="36">
+                            <Path Data="M0,34 L8,4 15,4 7,34Z M12,4 L18,4 30,26 28,34 24,34 11,11Z M24,34 L31,9 38,9 31,34Z" Fill="#63DDFF"/>
+                            <Path Data="M32,5 L33,1 36,1 35,5Z M37,5 L38,1 41,1 40,5Z" Fill="#DFFBFF"/>
+                        </Canvas>
+                    </Viewbox>
+                    <StackPanel>
+                        <TextBlock Text="NERVEFRAME" FontSize="17" FontWeight="Bold"/>
+                        <TextBlock Text="H O S T" FontSize="11" Foreground="#76D6F4" FontWeight="SemiBold"/>
+                    </StackPanel>
+                </StackPanel>
+                <StackPanel Grid.Row="1">
+                    <RadioButton x:Name="NavStream" GroupName="Page" Style="{StaticResource Nav}" IsChecked="True">
+                        <StackPanel Orientation="Horizontal">
+                            <Path Margin="0,1,13,0" Width="21" Height="19" StrokeThickness="1.6" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" Data="M1,3 Q1,1 3,1 L18,1 Q20,1 20,3 L20,13 Q20,15 18,15 L3,15 Q1,15 1,13 Z M6,18 L15,18 M10.5,15 L10.5,18"/>
+                            <TextBlock Text="Подключение"/>
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton x:Name="NavGames" GroupName="Page" Style="{StaticResource Nav}">
+                        <StackPanel Orientation="Horizontal">
+                            <Path Margin="0,0,13,0" Width="21" Height="20" StrokeThickness="1.6" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" Data="M6,4 Q3,4 2,10 L1,15 Q2,19 6,15 L8,13 13,13 16,16 Q20,19 20,15 L18,7 Q17,4 15,4Z M5,9 L10,9 M7.5,6.5 L7.5,11.5 M13,10 L14.5,10 M15,7 L16.5,7"/>
+                            <TextBlock Text="Игры"/>
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton x:Name="NavVr" GroupName="Page" Style="{StaticResource Nav}">
+                        <StackPanel Orientation="Horizontal">
+                            <Path Margin="0,1,13,0" Width="21" Height="19" StrokeThickness="1.6" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" Data="M1,5 Q1,2 4,2 L17,2 Q20,2 20,5 L20,13 Q20,16 17,16 L14,16 Q12,12 10.5,12 Q9,12 7,16 L4,16 Q1,16 1,13Z M5,8 L8,8 M13,8 L16,8"/>
+                            <TextBlock Text="Качество PCVR"/>
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton x:Name="NavDiagnostics" GroupName="Page" Style="{StaticResource Nav}">
+                        <StackPanel Orientation="Horizontal">
+                            <Path Margin="0,1,13,0" Width="21" Height="19" StrokeThickness="1.6" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" Data="M0,10 L5,10 8,3 12,17 15,7 17,10 21,10"/>
+                            <TextBlock Text="Диагностика"/>
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton x:Name="NavSystem" GroupName="Page" Style="{StaticResource Nav}">
+                        <StackPanel Orientation="Horizontal">
+                            <Path Margin="0,1,13,0" Width="21" Height="19" StrokeThickness="1.6" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" Data="M1,5 L5,5 M10,5 L20,5 M1,14 L11,14 M16,14 L20,14 M5,5 A2.5,2.5 0 1 1 10,5 A2.5,2.5 0 1 1 5,5 M11,14 A2.5,2.5 0 1 1 16,14 A2.5,2.5 0 1 1 11,14"/>
+                            <TextBlock Text="Параметры"/>
+                        </StackPanel>
+                    </RadioButton>
+                </StackPanel>
+                <StackPanel Grid.Row="2" Margin="10,0,6,0">
+                    <Border Background="#243C50" Height="1" Margin="0,0,0,16"/>
+                    <StackPanel Orientation="Horizontal">
+                        <Ellipse x:Name="HostLight" Height="7" Width="7" Fill="#8FA9C0" Margin="0,1,9,0"/>
+                        <TextBlock x:Name="HostState" FontWeight="SemiBold" Text="Хост остановлен"/>
+                    </StackPanel>
+                    <TextBlock x:Name="HostVersion" Style="{StaticResource Hint}" Margin="16,4,0,0"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+        <Grid Grid.Column="1" Margin="31,25,30,17">
+            <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+            <DockPanel Margin="0,0,0,20">
+                <Button x:Name="HideToTray" DockPanel.Dock="Right" Content="Свернуть в трей" VerticalAlignment="Center" Padding="14,6" MinHeight="34" FontSize="13"/>
+                <TextBlock x:Name="PageTitle" Text="Подключение" Style="{StaticResource Title}"/>
+            </DockPanel>
+            <ScrollViewer Grid.Row="1" x:Name="Scroll" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                <Grid x:Name="Body" Margin="0,0,4,0">
+                    <Grid.RenderTransform><TranslateTransform/></Grid.RenderTransform>
+                    <StackPanel x:Name="StreamPage">
+                        <Border BorderBrush="#2A536B" BorderThickness="1" CornerRadius="10" MinHeight="192" Margin="0,0,0,16">
+                            <Border.Background>
+                                <LinearGradientBrush StartPoint="0,0" EndPoint="1,0.65">
+                                    <GradientStop Color="#11283C"/><GradientStop Color="#0E2033" Offset="0.55"/>
+                                    <GradientStop Color="#12354A" Offset="1"/>
+                                </LinearGradientBrush>
+                            </Border.Background>
+                            <Grid ClipToBounds="True">
+                                <Grid.ColumnDefinitions><ColumnDefinition Width="1.45*"/><ColumnDefinition/></Grid.ColumnDefinitions>
+                                <StackPanel Grid.Column="0" Margin="24,19,0,20" VerticalAlignment="Center">
+                                    <StackPanel Orientation="Horizontal">
+                                        <Path Fill="#63DDFF" Data="M0,11 L4,0 7,0 3,11Z M6,11 L10,0 13,0 9,11Z" Margin="0,0,8,0"/>
+                                        <TextBlock x:Name="ComputerName" Text="WINDOWS" FontFamily="Consolas" Foreground="#8FE5FF" FontSize="13" TextTrimming="CharacterEllipsis" MaxWidth="265" TextWrapping="NoWrap"/>
+                                    </StackPanel>
+                                    <TextBlock x:Name="HeroTitle" Text="Готов к запуску" FontSize="25" FontWeight="SemiBold" Margin="0,8,0,3"/>
+                                    <TextBlock x:Name="HeroHint" Style="{StaticResource Hint}" Text="Запусти сеанс, затем открой NERVEFRAME на Quest." MinHeight="39"/>
+                                    <Button x:Name="SessionAction" Content="Запустить сеанс" Style="{StaticResource Main}" Margin="0,12,0,0" HorizontalAlignment="Left"/>
+                                </StackPanel>
+                                <Viewbox x:Name="Visor" Grid.Column="1" Margin="4,2,7,2" Stretch="Uniform" MaxHeight="212" IsHitTestVisible="False">
+                                    <Canvas Width="330" Height="204">
+                                        <Ellipse Width="307" Height="198" Canvas.Left="9" Canvas.Top="0">
+                                            <Ellipse.Fill>
+                                                <RadialGradientBrush>
+                                                    <GradientStop Color="#723ADCFF"/>
+                                                    <GradientStop Offset="1" Color="#0000BDF4"/>
+                                                </RadialGradientBrush>
+                                            </Ellipse.Fill>
+                                        </Ellipse>
+                                        <Path Stroke="#417592" StrokeThickness=".8" Data="M9,104 L320,104 M165,0 L165,200 M5,100 L5,108 M324,100 L324,108"/>
+                                        <Ellipse Canvas.Left="71" Canvas.Top="8" Width="188" Height="188" Stroke="#396887" StrokeThickness="1"/>
+                                        <Ellipse Canvas.Left="78" Canvas.Top="15" Width="174" Height="174" Stroke="#518CA6" StrokeDashArray="1,6" StrokeThickness="1.5"/>
+                                        <Path Stroke="#67DFFF" StrokeThickness="2" Data="M94,40 A94,94 0 0 1 143,11 M182,194 A94,94 0 0 0 241,157 M258,92 L260,108"/>
+                                        <Path Stroke="#568FAA" StrokeThickness="1.1" Data="M45,76 L18,76 10,68 M269,132 L304,132 312,140 M30,96 L37,96 M296,96 L304,96"/>
+                                        <Path Fill="#8EEFFF" Data="M9,65 L12,68 9,71 6,68Z M313,137 L316,140 313,143 310,140Z"/>
+                                        <Canvas>
+                                        <Canvas.RenderTransform><RotateTransform Angle="-6" CenterX="165" CenterY="100"/></Canvas.RenderTransform>
+                                        <Path Fill="#1E465C" Stroke="#66B9D7" StrokeThickness="1.2" Data="M82,90 C80,31 138,27 179,31 C223,34 250,45 250,87 L238,87 C232,55 215,52 173,48 C127,44 105,57 96,88Z"/>
+                                        <Path Stroke="#8DCAE1" StrokeThickness="1.2" Data="M99,58 C134,24 219,39 237,59"/>
+                                        <Path Fill="#163448" Stroke="#6DC1E1" StrokeThickness="1.3" Data="M79,70 L91,63 241,63 252,73 261,117 244,131 83,129 67,111Z"/>
+                                        <Path Stroke="#B8E9FC" StrokeThickness="1.4" Data="M84,62 Q85,54 108,54 L218,54 Q244,55 247,68 L256,114 Q253,137 230,140 L204,143 C192,144 183,123 165,123 C147,123 138,143 126,143 L99,141 Q73,138 73,113Z">
+                                            <Path.Fill>
+                                                <LinearGradientBrush StartPoint="0,0" EndPoint=".26,1">
+                                                    <GradientStop Color="#A2D2E3"/><GradientStop Offset=".35" Color="#537A94"/><GradientStop Offset="1" Color="#22455F"/>
+                                                </LinearGradientBrush>
+                                            </Path.Fill>
+                                        </Path>
+                                        <Path Stroke="#A9E9FF" StrokeThickness="1.3" Data="M78,79 Q80,61 100,60 L228,60 Q245,61 248,77 L253,111 Q253,128 230,131 L204,134 C192,134 182,114 165,114 C147,114 136,134 125,134 L97,131 Q74,129 74,110Z">
+                                            <Path.Fill>
+                                                <LinearGradientBrush StartPoint="0,0" EndPoint=".55,1">
+                                                    <GradientStop Color="#39768F"/><GradientStop Offset=".49" Color="#112B43"/><GradientStop Offset="1" Color="#061729"/>
+                                                </LinearGradientBrush>
+                                            </Path.Fill>
+                                        </Path>
+                                        <Path Fill="#2063DDFF" Data="M91,67 L155,64 98,127 Q80,126 79,114 L81,88Z M173,64 L196,64 140,122 127,130 113,129Z"/>
+                                        <Path Stroke="#9FECFF" StrokeThickness="1.6" Data="M82,92 L84,77 Q86,68 101,66 L176,66 M207,128 L233,125 Q245,123 246,112"/>
+                                        <Path Stroke="#56E2FF" StrokeThickness="2.8" Data="M91,109 L113,114 129,113 M201,113 L218,114 239,109"/>
+                                        <Path Stroke="#6E9AB3" StrokeThickness="1.2" Data="M103,74 L138,74 M194,74 L228,74"/>
+                                        <Path Fill="#C1F5FF" Data="M150,105 L155,84 160,84 155,105Z M157,84 L162,84 172,102 171,105 167,105 156,88Z M167,105 L172,84 177,84 172,105Z"/>
+                                        </Canvas>
+                                        <Ellipse Canvas.Top="161" Canvas.Left="79" Width="172" Height="18" Stroke="#4AA1BD" StrokeThickness=".9"/>
+                                        <Ellipse Canvas.Top="166" Canvas.Left="105" Width="120" Height="8" Fill="#265AD3FA"/>
+                                    </Canvas>
+                                </Viewbox>
+                            </Grid>
+                        </Border>
+                        <StackPanel x:Name="SessionOptions">
+                            <DockPanel Margin="0,0,0,10">
+                                <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                                    <RadioButton GroupName="Transport" x:Name="LanMode" IsChecked="True" Content="По сети" ToolTip="Прямое подключение по локальной сети"/>
+                                    <RadioButton GroupName="Transport" x:Name="AdbMode" Content="ADB" ToolTip="Служебное подключение по USB или Wi-Fi" Margin="0"/>
+                                </StackPanel>
+                                <TextBlock Text="Подключение к Quest" Style="{StaticResource Label}" VerticalAlignment="Center"/>
+                            </DockPanel>
+                        </StackPanel>
+                        <DockPanel x:Name="NicRow" Margin="0,0,0,10" Visibility="Collapsed">
+                            <Button x:Name="RefreshNic" Content="Обновить" DockPanel.Dock="Right" Margin="10,0,0,0"/>
+                            <TextBlock Text="Сеть шлема" VerticalAlignment="Center" Margin="0,0,16,0"/>
+                            <ComboBox x:Name="Nic" DisplayMemberPath="Label" SelectedValuePath="Address" AutomationProperties.Name="Сетевой адаптер"/>
+                        </DockPanel>
+                        <Border Style="{StaticResource Card}" x:Name="PairCard">
+                            <StackPanel>
+                                <DockPanel>
+                                    <WrapPanel DockPanel.Dock="Right" VerticalAlignment="Center">
+                                        <Button x:Name="PairAction" Content="Показать код" Margin="12,0,0,0"/>
+                                        <Button x:Name="Forget" Content="Отозвать доступ" Margin="8,0,0,0" Visibility="Collapsed"/>
+                                    </WrapPanel>
+                                    <StackPanel VerticalAlignment="Center">
+                                        <TextBlock x:Name="PairTitle" FontWeight="SemiBold" Text="Первое подключение"/>
+                                        <TextBlock x:Name="PairHint" Style="{StaticResource Hint}" Text="Запусти сеанс и введи код в шлеме." Margin="0,3,0,0"/>
+                                    </StackPanel>
+                                </DockPanel>
+                                <DockPanel x:Name="PairCodeRow" Visibility="Collapsed" Margin="0,10,0,0">
+                                    <TextBlock x:Name="Countdown" DockPanel.Dock="Right" VerticalAlignment="Center" Style="{StaticResource Hint}"/>
+                                    <TextBlock x:Name="PairCode" FontSize="30" Foreground="{StaticResource Ice}" FontFamily="Consolas" FontWeight="Bold"/>
+                                </DockPanel>
+                            </StackPanel>
+                        </Border>
+                        <Border Style="{StaticResource Card}" x:Name="AdbCard" Visibility="Collapsed">
+                            <StackPanel>
+                                <TextBlock Text="Авторизованный Quest" FontWeight="SemiBold"/>
+                                <TextBlock Style="{StaticResource Hint}" Text="Подключи шлем по USB или Wi-Fi и разреши отладку. Один доступный шлем выбирается автоматически." Margin="0,4,0,8"/>
+                                <DockPanel>
+                                    <Button x:Name="FindAdb" DockPanel.Dock="Right" Content="Найти шлемы" Margin="10,0,0,0"/>
+                                    <ComboBox x:Name="AdbDevices" AutomationProperties.Name="Устройство ADB" SelectedIndex="0">
+                                        <ComboBoxItem Content="Автоматический выбор"/>
+                                    </ComboBox>
+                                </DockPanel>
+                            </StackPanel>
+                        </Border>
+                        <Border Style="{StaticResource Card}">
+                            <StackPanel>
+                                <DockPanel>
+                                    <TextBlock x:Name="DisplaySize" DockPanel.Dock="Right" Foreground="#C0D8EA" VerticalAlignment="Center" FontFamily="Consolas"/>
+                                    <TextBlock Text="Рабочий стол" Style="{StaticResource Label}"/>
+                                </DockPanel>
+                                <StackPanel x:Name="Profile">
+                                    <Grid Margin="0,15,0,0">
+                                        <Grid.ColumnDefinitions><ColumnDefinition Width="1.4*"/><ColumnDefinition/></Grid.ColumnDefinitions>
+                                        <StackPanel>
+                                            <TextBlock Text="ВИДЕОКОДЕК" Style="{StaticResource Caption}"/>
+                                            <UniformGrid Rows="1" Margin="0,0,16,0">
+                                                <RadioButton GroupName="Codec" x:Name="Av1" Content="AV1" IsChecked="True"/>
+                                                <RadioButton GroupName="Codec" x:Name="Hevc" Content="HEVC"/>
+                                                <RadioButton GroupName="Codec" x:Name="H264" Content="H.264"/>
+                                            </UniformGrid>
+                                        </StackPanel>
+                                        <StackPanel Grid.Column="1">
+                                            <TextBlock Text="ЧАСТОТА ЗАХВАТА" Style="{StaticResource Caption}"/>
+                                            <UniformGrid Rows="1">
+                                                <RadioButton GroupName="Rate" x:Name="Fps30" Content="30 FPS"/>
+                                                <RadioButton GroupName="Rate" x:Name="Fps60" Content="60 FPS" IsChecked="True" Margin="0"/>
+                                            </UniformGrid>
+                                        </StackPanel>
+                                    </Grid>
+                                    <DockPanel Margin="0,15,0,10">
+                                        <TextBlock DockPanel.Dock="Left" VerticalAlignment="Center" Text="Битрейт" Margin="0,0,14,0"/>
+                                        <TextBlock x:Name="RateValue" DockPanel.Dock="Right" VerticalAlignment="Center" Foreground="{StaticResource Ice}" FontWeight="SemiBold" Width="98" TextAlignment="Right"/>
+                                        <Slider x:Name="Rate" Minimum="5" Maximum="200" TickFrequency="5" IsSnapToTickEnabled="True" Value="40" AutoToolTipPlacement="TopLeft" VerticalAlignment="Center" AutomationProperties.Name="Битрейт рабочего стола в Мбит/с"/>
+                                    </DockPanel>
+                                    <WrapPanel>
+                                        <CheckBox x:Name="Control" Content="Управление Windows" Margin="0,0,20,0"/>
+                                        <CheckBox x:Name="GameLaunch" Content="Запуск игр из шлема"/>
+                                    </WrapPanel>
+                                </StackPanel>
+                                <TextBlock x:Name="ActiveProfile" Style="{StaticResource Hint}" Margin="0,11,0,0" Visibility="Collapsed"/>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                    <StackPanel x:Name="GamesPage" Visibility="Collapsed">
+                        <Border Style="{StaticResource Card}">
+                            <DockPanel>
+                                <Button x:Name="RunSteam" Content="Запустить SteamVR" DockPanel.Dock="Right" IsEnabled="False"/>
+                                <StackPanel>
+                                    <TextBlock Text="SteamVR" Style="{StaticResource Label}"/>
+                                    <TextBlock x:Name="SteamState" Style="{StaticResource Hint}" Margin="0,4,0,0"/>
+                                </StackPanel>
+                            </DockPanel>
+                        </Border>
+                        <Border Style="{StaticResource Card}">
+                            <StackPanel>
+                                <DockPanel Margin="0,0,0,16">
+                                    <Button x:Name="RefreshGames" Content="Обновить" DockPanel.Dock="Right"/>
+                                    <TextBlock Text="Библиотека Steam" Style="{StaticResource Label}" VerticalAlignment="Center"/>
+                                </DockPanel>
+                                <ListBox x:Name="Games" MinHeight="118" MaxHeight="260" Padding="5" Background="#0B1825"
+                                         BorderThickness="1" BorderBrush="#2D455A" Foreground="#E7F5FF" AutomationProperties.Name="Игры на ПК"
+                                         ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                                    <ListBox.ItemContainerStyle>
+                                        <Style TargetType="ListBoxItem">
+                                            <Setter Property="Padding" Value="13,14"/>
+                                            <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                                            <Setter Property="Template">
+                                                <Setter.Value>
+                                                    <ControlTemplate TargetType="ListBoxItem">
+                                                        <Border x:Name="Row" Padding="{TemplateBinding Padding}" Background="#112639">
+                                                            <ContentPresenter/>
+                                                        </Border>
+                                                        <ControlTemplate.Triggers>
+                                                            <Trigger Property="IsSelected" Value="True"><Setter TargetName="Row" Property="Background" Value="#1F5067"/></Trigger>
+                                                            <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Row" Property="Background" Value="#1B3D55"/></Trigger>
+                                                        </ControlTemplate.Triggers>
+                                                    </ControlTemplate>
+                                                </Setter.Value>
+                                            </Setter>
+                                        </Style>
+                                    </ListBox.ItemContainerStyle>
+                                    <ListBox.ItemTemplate>
+                                        <DataTemplate>
+                                            <DockPanel>
+                                                <TextBlock DockPanel.Dock="Right" Text="{Binding InstallLabel}" Foreground="#B4CCDB"/>
+                                                <TextBlock Text="{Binding Name}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+                                            </DockPanel>
+                                        </DataTemplate>
+                                    </ListBox.ItemTemplate>
+                                </ListBox>
+                                <TextBlock x:Name="GamesStatus" Style="{StaticResource Hint}" Margin="0,13,0,14"/>
+                                <Button x:Name="RunGame" Style="{StaticResource Main}" Content="Запустить игру" IsEnabled="False" HorizontalAlignment="Left"/>
+                            </StackPanel>
+                        </Border>
+                        <Border Style="{StaticResource Card}">
+                            <StackPanel>
+                                <DockPanel>
+                                    <Button x:Name="FindPcvr" Content="Найти запросы" DockPanel.Dock="Right" Margin="12,0,0,0"/>
+                                    <TextBlock Text="Первое подключение к PCVR" Style="{StaticResource Label}" VerticalAlignment="Center"/>
+                                </DockPanel>
+                                <TextBlock Text="Разрешение драйвера SteamVR хранится отдельно от кода рабочего стола. Запусти SteamVR, войди в PCVR на Quest и проверь имя устройства перед выдачей доступа."
+                                           Style="{StaticResource Hint}" Margin="0,10,0,0"/>
+                                <TextBlock x:Name="PcvrClientsHint" Style="{StaticResource Hint}" Visibility="Collapsed" Margin="0,10,0,0"/>
+                                <DockPanel x:Name="TrustRow" Visibility="Collapsed" Margin="0,12,0,0">
+                                    <Button x:Name="TrustPcvr" Content="Доверять" DockPanel.Dock="Right" Margin="10,0,0,0" IsEnabled="False"/>
+                                    <ComboBox x:Name="PcvrClients" AutomationProperties.Name="Имена шлемов, ожидающих разрешения в SteamVR"/>
+                                </DockPanel>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                    <StackPanel x:Name="VrPage" Visibility="Collapsed">
+                        <DockPanel Margin="0,0,0,15">
+                            <Button x:Name="RefreshVr" DockPanel.Dock="Right" Content="Обновить" Margin="12,0,0,0"/>
+                            <TextBlock Text="Параметры драйвера действуют для всех игр. Для изменения запусти SteamVR с драйвером NERVEFRAME." Style="{StaticResource Hint}" VerticalAlignment="Center"/>
+                        </DockPanel>
+                        <Border Style="{StaticResource Card}">
+                            <StackPanel>
+                                <TextBlock Text="Разрешение рендера" Style="{StaticResource Label}"/>
+                                <TextBlock x:Name="CurrentRender" Style="{StaticResource Hint}" Margin="0,3,0,12"/>
+                                <DockPanel><Button x:Name="ApplyRender" Content="Применить" DockPanel.Dock="Right" Margin="10,0,0,0"/>
+                                    <ComboBox x:Name="RenderPreset" DisplayMemberPath="Label" SelectedValuePath="Name" AutomationProperties.Name="Разрешение на глаз"/>
+                                </DockPanel>
+                                <TextBlock Text="Для смены разрешения перезапусти игру и SteamVR." Style="{StaticResource Hint}" Margin="0,7,0,0"/>
+                            </StackPanel>
+                        </Border>
+                        <Border Style="{StaticResource Card}">
+                            <StackPanel>
+                                <TextBlock Text="Битрейт PCVR" Style="{StaticResource Label}"/>
+                                <TextBlock x:Name="CurrentBitrate" Style="{StaticResource Hint}" Margin="0,3,0,12"/>
+                                <DockPanel><Button x:Name="ApplyBitrate" Content="Применить" DockPanel.Dock="Right" Margin="10,0,0,0"/>
+                                    <ComboBox x:Name="Bitrate" IsEditable="True" AutomationProperties.Name="Постоянный битрейт PCVR"/>
+                                </DockPanel>
+                                <TextBlock Text="От 10 до 200 Мбит/с. Применяется в текущем потоке." Style="{StaticResource Hint}" Margin="0,7,0,0"/>
+                            </StackPanel>
+                        </Border>
+                        <Border Style="{StaticResource Card}">
+                            <StackPanel>
+                                <TextBlock Text="Цвет SDR" Style="{StaticResource Label}"/>
+                                <TextBlock x:Name="CurrentColor" Style="{StaticResource Hint}" Margin="0,3,0,12"/>
+                                <DockPanel><Button x:Name="ApplyColor" Content="Применить" DockPanel.Dock="Right" Margin="10,0,0,0"/>
+                                    <ComboBox x:Name="InputColorMode" DisplayMemberPath="Label" SelectedValuePath="Name" AutomationProperties.Name="Режим обработки SDR"/>
+                                </DockPanel>
+                                <TextBlock Text="После смены цвета повторно войди в PCVR." Style="{StaticResource Hint}" Margin="0,7,0,0"/>
+                            </StackPanel>
+                        </Border>
+                        <Border Style="{StaticResource Card}">
+                            <StackPanel>
+                                <TextBlock Text="Руки в SteamVR" Style="{StaticResource Label}"/>
+                                <TextBlock x:Name="CurrentHands" Style="{StaticResource Hint}" Margin="0,3,0,12"/>
+                                <DockPanel><Button x:Name="ApplyHands" Content="Применить" DockPanel.Dock="Right" Margin="10,0,0,0"/>
+                                    <ComboBox x:Name="HandMode" DisplayMemberPath="Label" SelectedValuePath="Name" AutomationProperties.Name="Передача скелета в SteamVR"/>
+                                </DockPanel>
+                                <TextBlock Text="Для смены режима перезапусти игру и SteamVR." Style="{StaticResource Hint}" Margin="0,7,0,0"/>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                    <StackPanel x:Name="DiagnosticsPage" Visibility="Collapsed">
+                        <Border Style="{StaticResource Card}">
+                            <StackPanel>
+                                <TextBlock Text="Этот компьютер" Style="{StaticResource Label}"/>
+                                <TextBlock x:Name="Hardware" Style="{StaticResource Hint}" Margin="0,12,0,0" LineHeight="24"/>
+                            </StackPanel>
+                        </Border>
+                        <Border Style="{StaticResource Card}">
+                            <StackPanel>
+                                <DockPanel><Button x:Name="OpenLog" DockPanel.Dock="Right" Content="Журнал хоста" Margin="12,0,0,0"/>
+                                    <TextBlock Text="Передача с ПК" Style="{StaticResource Label}" VerticalAlignment="Center"/>
+                                </DockPanel>
+                                <TextBlock x:Name="CaptureStats" Style="{StaticResource Hint}" Margin="0,14,0,0" LineHeight="22"/>
+                            </StackPanel>
+                        </Border>
+                        <Border Style="{StaticResource Card}">
+                            <StackPanel>
+                                <DockPanel><Button x:Name="InspectQuest" DockPanel.Dock="Right" Content="Проверить Quest" Margin="12,0,0,0"/>
+                                    <TextBlock Text="Проверка через ADB" Style="{StaticResource Label}" VerticalAlignment="Center"/>
+                                </DockPanel>
+                                <TextBlock x:Name="QuestStats" Style="{StaticResource Hint}" Margin="0,12,0,0" LineHeight="22" Text="Подключи авторизованный Quest. Для измерения декодирования оставь NERVEFRAME на рабочем столе."/>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                    <StackPanel x:Name="SystemPage" Visibility="Collapsed">
+                        <Border Style="{StaticResource Card}">
+                            <StackPanel>
+                                <TextBlock Text="Поведение окна" Style="{StaticResource Label}" Margin="0,0,0,14"/>
+                                <CheckBox x:Name="ReduceMotion" Content="Уменьшить движение"/>
+                                <CheckBox x:Name="MinimizeToTray" Content="При сворачивании скрывать окно в трей" Margin="0,8,0,0"/>
+                                <CheckBox x:Name="Autorun" Content="Открывать NERVEFRAME Host при входе в Windows" Margin="0,8,0,0"/>
+                                <CheckBox x:Name="StartInTray" Content="Запускать в трее при входе в Windows" Margin="0,8,0,0"/>
+                                <TextBlock Style="{StaticResource Hint}" Text="Автозапуск открывает панель управления. Для передачи изображения нажми «Запустить сеанс»." Margin="0,12,0,0"/>
+                            </StackPanel>
+                        </Border>
+                        <Border Style="{StaticResource Card}">
+                            <StackPanel>
+                                <TextBlock Text="Завершение сеанса" Style="{StaticResource Label}" Margin="0,0,0,10"/>
+                                <TextBlock Style="{StaticResource Hint}" Text="Передача рабочего стола продолжается после закрытия панели до истечения времени сеанса. Для её завершения используй «Остановить сеанс»."/>
+                                <DockPanel Margin="0,16,0,0">
+                                    <ComboBox x:Name="SessionDuration" DockPanel.Dock="Right" Width="190" SelectedIndex="0" AutomationProperties.Name="Длительность сеанса">
+                                        <ComboBoxItem Content="До остановки" Tag="0"/>
+                                        <ComboBoxItem Content="15 минут" Tag="900"/>
+                                        <ComboBoxItem Content="30 минут" Tag="1800"/>
+                                        <ComboBoxItem Content="1 час" Tag="3600"/>
+                                    </ComboBox>
+                                    <TextBlock Text="Длительность следующего сеанса" VerticalAlignment="Center"/>
+                                </DockPanel>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                </Grid>
+            </ScrollViewer>
+            <Border Grid.Row="2" BorderThickness="0,1,0,0" BorderBrush="#264157" Margin="0,9,4,0" Padding="0,11,0,0">
+                <TextBlock x:Name="Message" Style="{StaticResource Hint}" AutomationProperties.LiveSetting="Polite" MinHeight="22" MaxHeight="70" TextTrimming="CharacterEllipsis"/>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>

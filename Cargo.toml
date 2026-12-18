@@ -1,0 +1,36 @@
+[package]
+name = "openstreamxr-smoke"
+version = "0.7.2"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "NERVEFRAME native OpenXR desktop and PCVR preview for Meta Quest"
+
+[workspace]
+members = ["crates/stream-protocol", "crates/windows-host"]
+default-members = ["."]
+exclude = ["crates/desktop-control", "crates/desktop-interaction", "crates/pcvr-client", "crates/quest-pcvr"]
+resolver = "2"
+
+[lib]
+name = "openstreamxr_smoke"
+crate-type = ["cdylib"]
+
+[target.'cfg(target_os = "android")'.dependencies]
+android-activity = { version = "=0.6.0", features = ["native-activity"] }
+anyhow = "1"
+glam = "=0.34.2"
+glow = "=0.16.0"
+libloading = "0.9"
+openxr = { version = "=0.22.0", default-features = false, features = ["loaded"] }
+jpeg-decoder = { version = "=0.3.2", default-features = false }
+serde_json = "=1.0.154"
+jni = "=0.21.1"
+openstreamxr-protocol = { path = "crates/stream-protocol", features = ["lan"] }
+openstreamxr-desktop-control = { path = "crates/desktop-control" }
+openstreamxr-desktop-interaction = { path = "crates/desktop-interaction" }
+openstreamxr-quest-pcvr = { path = "crates/quest-pcvr", default-features = false }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "debuginfo"

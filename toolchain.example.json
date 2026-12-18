@@ -1,0 +1,16 @@
+{
+  "workRoot": "C:/tools/openstreamxr-work",
+  "javaHome": "C:/tools/jdk-17",
+  "androidSdkRoot": "C:/tools/android-sdk",
+  "androidNdkHome": "C:/tools/android-sdk/ndk/26.3.11579264",
+  "buildToolsDir": "C:/tools/android-sdk/build-tools/35.0.0",
+  "cargoHome": "C:/tools/rust/cargo",
+  "rustupHome": "C:/tools/rust/rustup",
+  "cargoExe": "C:/tools/rust/cargo/bin/cargo.exe",
+  "rustcExe": "C:/tools/rust/cargo/bin/rustc.exe",
+  "hostRustLinker": "C:/tools/rust/rustup/toolchains/stable-x86_64-pc-windows-gnu/lib/rustlib/x86_64-pc-windows-gnu/bin/self-contained/x86_64-w64-mingw32-gcc.exe",
+  "hostToolBin": "C:/tools/w64devkit/bin",
+  "androidClangExe": "C:/tools/android-sdk/ndk/26.3.11579264/toolchains/llvm/prebuilt/windows-x86_64/bin/clang.exe",
+  "pythonExe": "C:/Python314/python.exe",
+  "adbExe": "C:/tools/android-sdk/platform-tools/adb.exe"
+}

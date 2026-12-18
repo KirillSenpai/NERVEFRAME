@@ -1,0 +1,12 @@
+[
+  {
+    "path": "third_party/cargo/openxr-0.22.0/upstream/LICENSE-APACHE",
+    "origin": "https://raw.githubusercontent.com/Ralith/openxrs/eba4c6a75081348a6e6ef77147e05958f34f882a/LICENSE-APACHE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "path": "third_party/cargo/openxr-0.22.0/upstream/LICENSE-MIT",
+    "origin": "https://raw.githubusercontent.com/Ralith/openxrs/eba4c6a75081348a6e6ef77147e05958f34f882a/LICENSE-MIT",
+    "sha256": "ade7464c3862231dee5b9f464b7c9dbd8bec689524aa17f2c21c69760fe594fc"
+  }
+]

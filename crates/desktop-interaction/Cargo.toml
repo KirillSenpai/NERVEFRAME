@@ -1,0 +1,12 @@
+[package]
+name = "openstreamxr-desktop-interaction"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "Pure spatial placement and hit testing for an OpenStreamXR desktop screen"
+
+[workspace]
+resolver = "2"
+
+[dependencies]
+glam = "=0.34.2"

@@ -1,0 +1,31 @@
+[package]
+name = "openstreamxr-quest-pcvr"
+version = "0.1.8"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "NERVEFRAME native OpenXR PCVR preview for Quest"
+
+[workspace]
+resolver = "2"
+
+[lib]
+name = "openstreamxr_pcvr"
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = ["standalone"]
+standalone = []
+
+[target.'cfg(target_os = "android")'.dependencies]
+# ALVR 20.14.1 uses ndk-context for Activity.requestPermissions. Match its
+# Activity-backed 0.6.0; 0.6.1 supplies an Application instead.
+android-activity = { version = "=0.6.0", features = ["native-activity"] }
+anyhow = "1"
+glow = "=0.16.0"
+libloading = "=0.9.0"
+openxr = { version = "=0.22.0", default-features = false, features = ["loaded"] }
+jni = "=0.21.1"
+libc = "0.2"
+openstreamxr-pcvr-client = { path = "../pcvr-client" }
+openstreamxr-protocol = { path = "../stream-protocol" }
+serde_json = "1"

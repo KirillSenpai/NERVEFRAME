@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "retrieved_on": "2026-12-16",
+  "source": "registry+https://github.com/rust-lang/crates.io-index",
+  "purpose": "Official standard license texts for exact crate versions whose published archives and pinned repository roots omit separate license files. NERVEFRAME collected the texts from the license stewards. Credits reflect the package authors field. The Google Oboe C++ vendor notice is checked separately.",
+  "texts": {
+    "CC0-1.0": {
+      "source_url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "Apache-2.0": {
+      "source_url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  },
+  "packages": {
+    "hexf-parse-0.2.1": {
+      "name": "hexf-parse",
+      "version": "0.2.1",
+      "repository": "https://github.com/lifthrasiir/hexf",
+      "revision": "4225763d744183d720f575ae96d04161b4d08ea0",
+      "path_in_vcs": null,
+      "license": "CC0-1.0",
+      "archive_sha256": "dfa686283ad6dd069f105e5ab091b04c62850d3e4cf5d67debad1933f55023df",
+      "manifest_sha256": "dd7274968556f3f3309df5615d94437ec4e4823777cc440f91177b2170cbe2a7",
+      "credited_authors": [
+        "Kang Seonghoon"
+      ]
+    },
+    "oboe-0.6.1": {
+      "name": "oboe",
+      "version": "0.6.1",
+      "repository": "https://github.com/katyo/oboe-rs",
+      "revision": "7ea2b9b3bc9cdfa9ed4cbfeafdcafb47b3fac4e7",
+      "path_in_vcs": "",
+      "license": "Apache-2.0",
+      "archive_sha256": "e8b61bebd49e5d43f5f8cc7ee2891c16e0f41ec7954d36bcb6c14c5e0de867fb",
+      "manifest_sha256": "454d13b9ba90157b817cd0fcc35e42220f42d61e6cd155bb34ed80b9243dcb64",
+      "credited_authors": [
+        "K."
+      ]
+    },
+    "oboe-sys-0.6.1": {
+      "name": "oboe-sys",
+      "version": "0.6.1",
+      "repository": "https://github.com/katyo/oboe-rs",
+      "revision": "7ea2b9b3bc9cdfa9ed4cbfeafdcafb47b3fac4e7",
+      "path_in_vcs": "sys",
+      "license": "Apache-2.0",
+      "archive_sha256": "6c8bb09a4a2b1d668170cfe0a7d5bc103f8999fb316c98099b6a9939c9f2e79d",
+      "manifest_sha256": "af0c44ff1353653c6491d8380ebb3978c8ced5bca388461eeb59451161f38dbc",
+      "credited_authors": [
+        "K."
+      ]
+    }
+  }
+}

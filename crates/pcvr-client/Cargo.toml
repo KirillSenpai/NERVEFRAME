@@ -1,0 +1,16 @@
+[package]
+name = "openstreamxr-pcvr-client"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Owned PCVR client adapter over a pinned ALVR transport core"
+
+# Isolated integration workspace; the stable desktop workspace is unchanged.
+[workspace]
+resolver = "2"
+
+[dependencies]
+alvr_client_core = { git = "https://github.com/alvr-org/ALVR", rev = "a9f6542fa507a841f40ab4f3fcb531427cd02550" }
+alvr_common = { git = "https://github.com/alvr-org/ALVR", rev = "a9f6542fa507a841f40ab4f3fcb531427cd02550" }
+alvr_packets = { git = "https://github.com/alvr-org/ALVR", rev = "a9f6542fa507a841f40ab4f3fcb531427cd02550" }
+alvr_session = { git = "https://github.com/alvr-org/ALVR", rev = "a9f6542fa507a841f40ab4f3fcb531427cd02550" }

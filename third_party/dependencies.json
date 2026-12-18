@@ -1,0 +1,2474 @@
+{
+  "schema_version": 1,
+  "scope": "All non-workspace packages in supplied Cargo metadata, including build/proc-macro and target-specific dependencies; not a claim that every crate is linked into the APK. Separately packaged OpenXR loader AAR is included. External FFmpeg is documented separately in third_party/ffmpeg/provenance.json and docs/MEDIA_TOOLCHAIN.md, outside this Cargo inventory. OS libraries and development toolchains are excluded.",
+  "cargo_package_count": 91,
+  "cargo_metadata_sha256": "b1cbb2dde1a279cb36b9fe3636617989d510c32393478d6466351035cbc146e4",
+  "inventory_contains_local_paths": false,
+  "gpl_family_in_declared_license_expressions": [
+    "r-efi 6.0.0"
+  ],
+  "missing_license_texts": [],
+  "dependencies": [
+    {
+      "name": "android-activity",
+      "version": "0.6.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-mobile/android-activity",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/android-activity/0.6.1",
+      "source_revision": "b4ddf059b77be12cdb955d394e65a92e7568d936",
+      "notices": [
+        {
+          "path": "third_party/cargo/android-activity-0.6.1/crate/LICENSE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE",
+          "sha256": "9885fa029a2925a4cb30a3f9d7cd2d7b7e627ddc8d3ffaafd4583332d026a5b4"
+        },
+        {
+          "path": "third_party/cargo/android-activity-0.6.1/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+        },
+        {
+          "path": "third_party/cargo/android-activity-0.6.1/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+        }
+      ]
+    },
+    {
+      "name": "android-properties",
+      "version": "0.2.2",
+      "license": "MIT",
+      "repository": "https://github.com/miklelappo/android-properties",
+      "authors": [
+        "Mikhail Lappo <mikhail.lappo@esrlabs.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/android-properties/0.2.2",
+      "source_revision": "35f123fa53be399307eb861b033a62f0ed193d83",
+      "notices": [
+        {
+          "path": "third_party/cargo/android-properties-0.2.2/crate/LICENSE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE",
+          "sha256": "e6cf2125132847ba7e2f46d64e64869873d0c097493329e2b4af3db04793151f"
+        }
+      ]
+    },
+    {
+      "name": "anyhow",
+      "version": "1.0.104",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/anyhow",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/anyhow/1.0.104",
+      "source_revision": "1dbe1862aae650423e3361fbd20b7d17c5109cc3",
+      "notices": [
+        {
+          "path": "third_party/cargo/anyhow-1.0.104/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/anyhow-1.0.104/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "bitflags",
+      "version": "2.13.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/bitflags/bitflags",
+      "authors": [
+        "The Rust Project Developers"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/bitflags/2.13.2",
+      "source_revision": "80ce9b545acb0bd42150695fc351889cac1d8eb4",
+      "notices": [
+        {
+          "path": "third_party/cargo/bitflags-2.13.2/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/bitflags-2.13.2/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb"
+        }
+      ]
+    },
+    {
+      "name": "bumpalo",
+      "version": "3.20.3",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/fitzgen/bumpalo",
+      "authors": [
+        "Nick Fitzgerald <fitzgen@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/bumpalo/3.20.3",
+      "source_revision": "84654ace6be4444da3ff102a0a0af3b38c4df4fb",
+      "notices": [
+        {
+          "path": "third_party/cargo/bumpalo-3.20.3/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/bumpalo-3.20.3/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "65f94e99ddaf4f5d1782a6dae23f35d4293a9a01444a13135a6887017d353cee"
+        }
+      ]
+    },
+    {
+      "name": "bytes",
+      "version": "1.12.1",
+      "license": "MIT",
+      "repository": "https://github.com/tokio-rs/bytes",
+      "authors": [
+        "Carl Lerche <me@carllerche.com>",
+        "Sean McArthur <sean@seanmonstar.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/bytes/1.12.1",
+      "source_revision": "76c0fbb54ed4336caf9d2311658a2f4a5627c21d",
+      "notices": [
+        {
+          "path": "third_party/cargo/bytes-1.12.1/crate/LICENSE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE",
+          "sha256": "45f522cacecb1023856e46df79ca625dfc550c94910078bd8aec6e02880b3d42"
+        }
+      ]
+    },
+    {
+      "name": "cc",
+      "version": "1.11.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/cc-rs",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/cc/1.11.1",
+      "source_revision": "401b5a63050f33d86e58b2e303c1e7b0a1e8ff19",
+      "notices": [
+        {
+          "path": "third_party/cargo/cc-1.11.1/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/cc-1.11.1/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        }
+      ]
+    },
+    {
+      "name": "cesu8",
+      "version": "1.1.0",
+      "license": "Apache-2.0/MIT",
+      "repository": "https://github.com/emk/cesu8-rs",
+      "authors": [
+        "Eric Kidd <git@randomhacks.net>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/cesu8/1.1.0",
+      "source_revision": null,
+      "notices": [
+        {
+          "path": "third_party/cargo/cesu8-1.1.0/crate/COPYRIGHT-RUST.txt",
+          "origin": "published crate archive",
+          "source_path": "COPYRIGHT-RUST.txt",
+          "sha256": "5ca77347e58205d3b543c04a9c5bdd11d20a9f3108a7b246640edffa999b5f35"
+        }
+      ]
+    },
+    {
+      "name": "cfg-if",
+      "version": "1.0.5",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/cfg-if",
+      "authors": [
+        "Alex Crichton <alex@alexcrichton.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/cfg-if/1.0.5",
+      "source_revision": "8b0a2b0fc1fa3b3741b9e72895f390cf499fe36f",
+      "notices": [
+        {
+          "path": "third_party/cargo/cfg-if-1.0.5/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/cfg-if-1.0.5/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        }
+      ]
+    },
+    {
+      "name": "combine",
+      "version": "4.6.9",
+      "license": "MIT",
+      "repository": "https://github.com/Marwes/combine",
+      "authors": [
+        "Markus Westerlind <marwes91@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/combine/4.6.9",
+      "source_revision": "a2da738ca628bb2e2ef9881fce8e35cbafc455b2",
+      "notices": [
+        {
+          "path": "third_party/cargo/combine-4.6.9/crate/LICENSE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE",
+          "sha256": "9bbc1b3dc4674a9ebb12c2a62f54fe3c08672539717f8d05828f684b6cc419a3"
+        }
+      ]
+    },
+    {
+      "name": "equivalent",
+      "version": "1.0.3",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/indexmap-rs/equivalent",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/equivalent/1.0.3",
+      "source_revision": "4ee88130bd4ab3229e785533da2af641be22deac",
+      "notices": [
+        {
+          "path": "third_party/cargo/equivalent-1.0.3/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/equivalent-1.0.3/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "7365cc8878a1d7ce155a58c4ca09c3d7a6be413efa5334a80ea842912b669349"
+        }
+      ]
+    },
+    {
+      "name": "find-msvc-tools",
+      "version": "0.1.15",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/cc-rs",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/find-msvc-tools/0.1.15",
+      "source_revision": "ffbb10da608f715ed69a4561c4cbdca7c6fbbba6",
+      "notices": [
+        {
+          "path": "third_party/cargo/find-msvc-tools-0.1.15/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/find-msvc-tools-0.1.15/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        }
+      ]
+    },
+    {
+      "name": "futures-core",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/futures-core/0.3.34",
+      "source_revision": "705e6b5c0f06535b1aac1cb1989a172b3d45be8c",
+      "notices": [
+        {
+          "path": "third_party/cargo/futures-core-0.3.34/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        },
+        {
+          "path": "third_party/cargo/futures-core-0.3.34/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        }
+      ]
+    },
+    {
+      "name": "futures-task",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/futures-task/0.3.34",
+      "source_revision": "705e6b5c0f06535b1aac1cb1989a172b3d45be8c",
+      "notices": [
+        {
+          "path": "third_party/cargo/futures-task-0.3.34/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        },
+        {
+          "path": "third_party/cargo/futures-task-0.3.34/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        }
+      ]
+    },
+    {
+      "name": "futures-util",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/futures-util/0.3.34",
+      "source_revision": "705e6b5c0f06535b1aac1cb1989a172b3d45be8c",
+      "notices": [
+        {
+          "path": "third_party/cargo/futures-util-0.3.34/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        },
+        {
+          "path": "third_party/cargo/futures-util-0.3.34/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        }
+      ]
+    },
+    {
+      "name": "getrandom",
+      "version": "0.4.3",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-random/getrandom",
+      "authors": [
+        "The Rand Project Developers"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/getrandom/0.4.3",
+      "source_revision": "5e7cd5733536844a9856dc7259bd4696bbe5e3ae",
+      "notices": [
+        {
+          "path": "third_party/cargo/getrandom-0.4.3/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "aaff376532ea30a0cd5330b9502ad4a4c8bf769c539c87ffe78819d188a18ebf"
+        },
+        {
+          "path": "third_party/cargo/getrandom-0.4.3/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "523a42c25d245dde9c015f882cec7f4555aad883382a6cf19b4b7d9b2cd5419b"
+        }
+      ]
+    },
+    {
+      "name": "glam",
+      "version": "0.34.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/bitshifter/glam-rs",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/glam/0.34.2",
+      "source_revision": "173a14aa2938080db9afbc01d42c3771443b7554",
+      "notices": [
+        {
+          "path": "third_party/cargo/glam-0.34.2/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "be33ddb87a30fd321ab100e2d922cba512e50ec7a63d8e62e5bfc0798dd4b585"
+        },
+        {
+          "path": "third_party/cargo/glam-0.34.2/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "glow",
+      "version": "0.18.0",
+      "license": "MIT OR Apache-2.0 OR Zlib",
+      "repository": "https://github.com/grovesNL/glow",
+      "authors": [
+        "Joshua Groves <josh@joshgroves.com>",
+        "Dzmitry Malyshau <kvarkus@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/glow/0.18.0",
+      "source_revision": "62250dc64e7e531c280beea251f39aa49ba0b2f1",
+      "notices": [
+        {
+          "path": "third_party/cargo/glow-0.18.0/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "769f80b5bcb42ed0af4e4d2fd74e1ac9bf843cb80c5a29219d1ef3544428a6bb"
+        },
+        {
+          "path": "third_party/cargo/glow-0.18.0/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        },
+        {
+          "path": "third_party/cargo/glow-0.18.0/crate/LICENSE-ZLIB",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-ZLIB",
+          "sha256": "b3ec01ad0869c5c50937bc68780cd0bb44e235ad858dfa54a7a381dced9b115a"
+        }
+      ]
+    },
+    {
+      "name": "hashbrown",
+      "version": "0.17.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/hashbrown",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/hashbrown/0.17.1",
+      "source_revision": "c62a63a61b7caf2de8f9ecb7b06a66b0ab6bdf3d",
+      "notices": [
+        {
+          "path": "third_party/cargo/hashbrown-0.17.1/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/hashbrown-0.17.1/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2"
+        }
+      ]
+    },
+    {
+      "name": "indexmap",
+      "version": "2.14.2",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/indexmap-rs/indexmap",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/indexmap/2.14.2",
+      "source_revision": "41a870887c4c77adf665886e63df08f406bfe37a",
+      "notices": [
+        {
+          "path": "third_party/cargo/indexmap-2.14.2/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/indexmap-2.14.2/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "ecc269ef87fd38a1d98e30bfac9ba964a9dbd9315c3770fed98d4d7cb5882055"
+        }
+      ]
+    },
+    {
+      "name": "itoa",
+      "version": "1.0.18",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/itoa",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/itoa/1.0.18",
+      "source_revision": "af77385d0daf4d0e949e81f2588be2e44f69f086",
+      "notices": [
+        {
+          "path": "third_party/cargo/itoa-1.0.18/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/itoa-1.0.18/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "jni",
+      "version": "0.21.1",
+      "license": "MIT/Apache-2.0",
+      "repository": "https://github.com/jni-rs/jni-rs",
+      "authors": [
+        "Josh Chase <josh@prevoty.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/jni/0.21.1",
+      "source_revision": "09a5911358ffa846b5c85451c050a0e64669e863",
+      "notices": [
+        {
+          "path": "third_party/cargo/jni-0.21.1/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/jni-0.21.1/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "fea1d5bf3dd71605ce5d7d2ff695c1837e914c77195e523a86b5391716477960"
+        }
+      ]
+    },
+    {
+      "name": "jni",
+      "version": "0.22.4",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/jni-rs/jni-rs",
+      "authors": [
+        "jni team"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/jni/0.22.4",
+      "source_revision": "5ae9458a4ec44c5318f37ddc7569c1d4ae8a69e7",
+      "notices": [
+        {
+          "path": "third_party/cargo/jni-0.22.4/upstream/LICENSE-APACHE",
+          "origin": "https://raw.githubusercontent.com/jni-rs/jni-rs/5ae9458a4ec44c5318f37ddc7569c1d4ae8a69e7/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/jni-0.22.4/upstream/LICENSE-MIT",
+          "origin": "https://raw.githubusercontent.com/jni-rs/jni-rs/5ae9458a4ec44c5318f37ddc7569c1d4ae8a69e7/LICENSE-MIT",
+          "sha256": "fea1d5bf3dd71605ce5d7d2ff695c1837e914c77195e523a86b5391716477960"
+        }
+      ]
+    },
+    {
+      "name": "jni-macros",
+      "version": "0.22.4",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/jni-rs/jni-rs",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/jni-macros/0.22.4",
+      "source_revision": "33045a124105c939d1e2cbdcb5a39e5d868ffa03",
+      "notices": [
+        {
+          "path": "third_party/cargo/jni-macros-0.22.4/upstream/LICENSE-APACHE",
+          "origin": "https://raw.githubusercontent.com/jni-rs/jni-rs/33045a124105c939d1e2cbdcb5a39e5d868ffa03/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/jni-macros-0.22.4/upstream/LICENSE-MIT",
+          "origin": "https://raw.githubusercontent.com/jni-rs/jni-rs/33045a124105c939d1e2cbdcb5a39e5d868ffa03/LICENSE-MIT",
+          "sha256": "fea1d5bf3dd71605ce5d7d2ff695c1837e914c77195e523a86b5391716477960"
+        }
+      ]
+    },
+    {
+      "name": "jni-sys",
+      "version": "0.3.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/jni-rs/jni-sys",
+      "authors": [
+        "Steven Fackler <sfackler@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/jni-sys/0.3.1",
+      "source_revision": "1985e8bdd087b768032e03bbc8b6cd574a574ffd",
+      "notices": [
+        {
+          "path": "third_party/cargo/jni-sys-0.3.1/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+        },
+        {
+          "path": "third_party/cargo/jni-sys-0.3.1/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "1d85bd754b04ceec93e98e890edd1fa3c6a22e81bcb32135806beeccefa51cd1"
+        }
+      ]
+    },
+    {
+      "name": "jni-sys",
+      "version": "0.4.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/jni-rs/jni-sys",
+      "authors": [
+        "Steven Fackler <sfackler@gmail.com>",
+        "Robert Bragg <robert@sixbynine.org>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/jni-sys/0.4.1",
+      "source_revision": "65ea279041232aec345dbd9483b3956c788862aa",
+      "notices": [
+        {
+          "path": "third_party/cargo/jni-sys-0.4.1/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+        },
+        {
+          "path": "third_party/cargo/jni-sys-0.4.1/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "1d85bd754b04ceec93e98e890edd1fa3c6a22e81bcb32135806beeccefa51cd1"
+        }
+      ]
+    },
+    {
+      "name": "jni-sys-macros",
+      "version": "0.4.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/jni-rs/jni-sys",
+      "authors": [
+        "Robert Bragg <robert@sixbynine.org>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/jni-sys-macros/0.4.1",
+      "source_revision": "64d77b7a5f119d7b55b4e2c169a4668067ff59e6",
+      "notices": [
+        {
+          "path": "third_party/cargo/jni-sys-macros-0.4.1/upstream/LICENSE-APACHE",
+          "origin": "https://raw.githubusercontent.com/jni-rs/jni-sys/64d77b7a5f119d7b55b4e2c169a4668067ff59e6/LICENSE-APACHE",
+          "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+        },
+        {
+          "path": "third_party/cargo/jni-sys-macros-0.4.1/upstream/LICENSE-MIT",
+          "origin": "https://raw.githubusercontent.com/jni-rs/jni-sys/64d77b7a5f119d7b55b4e2c169a4668067ff59e6/LICENSE-MIT",
+          "sha256": "1d85bd754b04ceec93e98e890edd1fa3c6a22e81bcb32135806beeccefa51cd1"
+        }
+      ]
+    },
+    {
+      "name": "jobserver",
+      "version": "0.1.35",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/jobserver-rs",
+      "authors": [
+        "Alex Crichton <alex@alexcrichton.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/jobserver/0.1.35",
+      "source_revision": "85ba04e3cf89e5c10e7b82de69f6be6dff9d3ec3",
+      "notices": [
+        {
+          "path": "third_party/cargo/jobserver-0.1.35/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/jobserver-0.1.35/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        }
+      ]
+    },
+    {
+      "name": "jpeg-decoder",
+      "version": "0.3.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/image-rs/jpeg-decoder",
+      "authors": [
+        "The image-rs Developers"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/jpeg-decoder/0.3.2",
+      "source_revision": "eb2d7c0f6a2d0298aba7a7f8b9ca1440353e8f8c",
+      "notices": [
+        {
+          "path": "third_party/cargo/jpeg-decoder-0.3.2/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/jpeg-decoder-0.3.2/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "22b83fb92a50418c7df9564b9c179fa2a0e74f293bc58b72dd7e218fc0902143"
+        }
+      ]
+    },
+    {
+      "name": "jpeg-encoder",
+      "version": "0.6.1",
+      "license": "(MIT OR Apache-2.0) AND IJG",
+      "repository": "https://github.com/vstroebel/jpeg-encoder",
+      "authors": [
+        "Volker Ströbel <volkerstroebel@mysurdity.de>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/jpeg-encoder/0.6.1",
+      "source_revision": "d85bc4c329b1d9060e1c87ac8fff79a48cc4c734",
+      "notices": [
+        {
+          "path": "third_party/cargo/jpeg-encoder-0.6.1/embedded/IJG-fdct-header.txt",
+          "origin": "published crate archive, verbatim embedded source header",
+          "source_path": "src/fdct.rs",
+          "source_sha256": "0b59244bbd05b2593ded252ecf0d010a8a4c6ec1d4713b3caeb6fb724586e4d6",
+          "extraction": "first complete C-style comment, bytes unchanged",
+          "sha256": "432424ca69caaa82565c0491c11cdab311a2e7d39180970b8ba22017996bf678"
+        },
+        {
+          "path": "third_party/cargo/jpeg-encoder-0.6.1/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "85a884980abd6032fc6b5439ba918ab16db9ac9051b5cf18db9c27c587df07c0"
+        },
+        {
+          "path": "third_party/cargo/jpeg-encoder-0.6.1/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "4d022727ea392ebba2fe5e9a5f78c610a0eae506b491f3db29c78b6d430d6503"
+        },
+        {
+          "path": "third_party/cargo/jpeg-encoder-0.6.1/crate/README.md",
+          "origin": "published crate archive",
+          "source_path": "README.md",
+          "sha256": "841054cb237e14a63a23a18df6eb21d25b2be298e35bb72d47791a7fa442be96"
+        }
+      ]
+    },
+    {
+      "name": "js-sys",
+      "version": "0.3.107",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys",
+      "authors": [
+        "The wasm-bindgen Developers"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/js-sys/0.3.107",
+      "source_revision": "c93b8ae848d4d9e6beaeaf9516e18a7cadd818a2",
+      "notices": [
+        {
+          "path": "third_party/cargo/js-sys-0.3.107/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/js-sys-0.3.107/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        }
+      ]
+    },
+    {
+      "name": "libc",
+      "version": "0.2.191",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/libc",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/libc/0.2.191",
+      "source_revision": "ccc2ff4aaab962f7fde7b8edda7379c045b1ca12",
+      "notices": [
+        {
+          "path": "third_party/cargo/libc-0.2.191/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/libc-0.2.191/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "123a331b5dbf04c30097fa43b8f858bc85df671fe776de498d01f3d6b7c1f69e"
+        }
+      ]
+    },
+    {
+      "name": "libloading",
+      "version": "0.9.0",
+      "license": "ISC",
+      "repository": "https://github.com/nagisa/rust_libloading/",
+      "authors": [
+        "Simonas Kazlauskas <libloading@kazlauskas.me>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/libloading/0.9.0",
+      "source_revision": "dab97c569b33bd515e16637b8dedbdc696d9ec9c",
+      "notices": [
+        {
+          "path": "third_party/cargo/libloading-0.9.0/crate/LICENSE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE",
+          "sha256": "b29f8b01452350c20dd1af16ef83b598fea3053578ccc1c7a0ef40e57be2620f"
+        }
+      ]
+    },
+    {
+      "name": "log",
+      "version": "0.4.35",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/log",
+      "authors": [
+        "The Rust Project Developers"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/log/0.4.35",
+      "source_revision": "a46450ba763280c29d35b53aa8ad0ff1fc1d78d0",
+      "notices": [
+        {
+          "path": "third_party/cargo/log-0.4.35/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/log-0.4.35/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb"
+        }
+      ]
+    },
+    {
+      "name": "memchr",
+      "version": "2.8.3",
+      "license": "Unlicense OR MIT",
+      "repository": "https://github.com/BurntSushi/memchr",
+      "authors": [
+        "Andrew Gallant <jamslam@gmail.com>",
+        "bluss"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/memchr/2.8.3",
+      "source_revision": "5fdb40c054e1fff359a2f7bdf7f87a13b34b465d",
+      "notices": [
+        {
+          "path": "third_party/cargo/memchr-2.8.3/crate/COPYING",
+          "origin": "published crate archive",
+          "source_path": "COPYING",
+          "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f"
+        },
+        {
+          "path": "third_party/cargo/memchr-2.8.3/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+        },
+        {
+          "path": "third_party/cargo/memchr-2.8.3/crate/UNLICENSE",
+          "origin": "published crate archive",
+          "source_path": "UNLICENSE",
+          "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c"
+        }
+      ]
+    },
+    {
+      "name": "ndk",
+      "version": "0.9.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-mobile/ndk",
+      "authors": [
+        "The Rust Mobile contributors"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/ndk/0.9.0",
+      "source_revision": "49bbbba16c58ff63cb8a0ad0eca5a9fb7ecaec25",
+      "notices": [
+        {
+          "path": "third_party/cargo/ndk-0.9.0/upstream/LICENSE-APACHE",
+          "origin": "https://raw.githubusercontent.com/rust-mobile/ndk/49bbbba16c58ff63cb8a0ad0eca5a9fb7ecaec25/LICENSE-APACHE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "third_party/cargo/ndk-0.9.0/upstream/LICENSE-MIT",
+          "origin": "https://raw.githubusercontent.com/rust-mobile/ndk/49bbbba16c58ff63cb8a0ad0eca5a9fb7ecaec25/LICENSE-MIT",
+          "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+        }
+      ]
+    },
+    {
+      "name": "ndk-context",
+      "version": "0.1.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-windowing/android-ndk-rs",
+      "authors": [
+        "The Rust Windowing contributors"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/ndk-context/0.1.1",
+      "source_revision": "10f2ba388fca20f7349996ebae26ccda7a6fda5c",
+      "notices": [
+        {
+          "path": "third_party/cargo/ndk-context-0.1.1/upstream/LICENSE-APACHE",
+          "origin": "https://raw.githubusercontent.com/rust-windowing/android-ndk-rs/10f2ba388fca20f7349996ebae26ccda7a6fda5c/LICENSE-APACHE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "third_party/cargo/ndk-context-0.1.1/upstream/LICENSE-MIT",
+          "origin": "https://raw.githubusercontent.com/rust-windowing/android-ndk-rs/10f2ba388fca20f7349996ebae26ccda7a6fda5c/LICENSE-MIT",
+          "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+        }
+      ]
+    },
+    {
+      "name": "ndk-sys",
+      "version": "0.6.0+11769913",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-mobile/ndk",
+      "authors": [
+        "The Rust Windowing contributors"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/ndk-sys/0.6.0+11769913",
+      "source_revision": "49bbbba16c58ff63cb8a0ad0eca5a9fb7ecaec25",
+      "notices": [
+        {
+          "path": "third_party/cargo/ndk-sys-0.6.0+11769913/upstream/LICENSE-APACHE",
+          "origin": "https://raw.githubusercontent.com/rust-mobile/ndk/49bbbba16c58ff63cb8a0ad0eca5a9fb7ecaec25/LICENSE-APACHE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "third_party/cargo/ndk-sys-0.6.0+11769913/upstream/LICENSE-MIT",
+          "origin": "https://raw.githubusercontent.com/rust-mobile/ndk/49bbbba16c58ff63cb8a0ad0eca5a9fb7ecaec25/LICENSE-MIT",
+          "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+        }
+      ]
+    },
+    {
+      "name": "num_enum",
+      "version": "0.7.6",
+      "license": "BSD-3-Clause OR MIT OR Apache-2.0",
+      "repository": "https://github.com/illicitonion/num_enum",
+      "authors": [
+        "Daniel Wagner-Hall <dawagner@gmail.com>",
+        "Daniel Henry-Mantilla <daniel.henry.mantilla@gmail.com>",
+        "Vincent Esche <regexident@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/num_enum/0.7.6",
+      "source_revision": "f11d81c6cb644489f8a0fc24f9eea9a53d66f92e",
+      "notices": [
+        {
+          "path": "third_party/cargo/num_enum-0.7.6/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/num_enum-0.7.6/crate/LICENSE-BSD",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-BSD",
+          "sha256": "0be96d891d00e0ae0df75d7f3289b12871c000a1f5ac744f3b570768d4bb277c"
+        },
+        {
+          "path": "third_party/cargo/num_enum-0.7.6/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "num_enum_derive",
+      "version": "0.7.6",
+      "license": "BSD-3-Clause OR MIT OR Apache-2.0",
+      "repository": "https://github.com/illicitonion/num_enum",
+      "authors": [
+        "Daniel Wagner-Hall <dawagner@gmail.com>",
+        "Daniel Henry-Mantilla <daniel.henry.mantilla@gmail.com>",
+        "Vincent Esche <regexident@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/num_enum_derive/0.7.6",
+      "source_revision": "f11d81c6cb644489f8a0fc24f9eea9a53d66f92e",
+      "notices": [
+        {
+          "path": "third_party/cargo/num_enum_derive-0.7.6/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/num_enum_derive-0.7.6/crate/LICENSE-BSD",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-BSD",
+          "sha256": "0be96d891d00e0ae0df75d7f3289b12871c000a1f5ac744f3b570768d4bb277c"
+        },
+        {
+          "path": "third_party/cargo/num_enum_derive-0.7.6/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "openxr",
+      "version": "0.22.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/Ralith/openxrs",
+      "authors": [
+        "Benjamin Saunders <ben.e.saunders@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/openxr/0.22.0",
+      "source_revision": "eba4c6a75081348a6e6ef77147e05958f34f882a",
+      "notices": [
+        {
+          "path": "third_party/cargo/openxr-0.22.0/upstream/LICENSE-APACHE",
+          "origin": "https://raw.githubusercontent.com/Ralith/openxrs/eba4c6a75081348a6e6ef77147e05958f34f882a/LICENSE-APACHE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "third_party/cargo/openxr-0.22.0/upstream/LICENSE-MIT",
+          "origin": "https://raw.githubusercontent.com/Ralith/openxrs/eba4c6a75081348a6e6ef77147e05958f34f882a/LICENSE-MIT",
+          "sha256": "ade7464c3862231dee5b9f464b7c9dbd8bec689524aa17f2c21c69760fe594fc"
+        }
+      ]
+    },
+    {
+      "name": "openxr-sys",
+      "version": "0.14.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/Ralith/openxrs",
+      "authors": [
+        "Benjamin Saunders <ben.e.saunders@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/openxr-sys/0.14.0",
+      "source_revision": "eba4c6a75081348a6e6ef77147e05958f34f882a",
+      "notices": [
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/COPYING.adoc",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/COPYING.adoc",
+          "sha256": "b7a6297e6013f7b1664a68829e83868d1bf2cf29efa384dd0cc74f2aedd35df5"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/LICENSE",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/LICENSES/Apache-2.0.txt",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/LICENSES/Apache-2.0.txt",
+          "sha256": "d3910dee6fe9fe134856d76268fe82adb1ade1ecf51b3568b7da6b94894b88f3"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/LICENSES/BSD-3-Clause.txt",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/LICENSES/BSD-3-Clause.txt",
+          "sha256": "e11af671c491efac2f94c1d752bea92f4308ca2450c7d11e582e4b48c40e4de1"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/LICENSES/BSL-1.0.txt",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/LICENSES/BSL-1.0.txt",
+          "sha256": "ced281c5b79c2d6bc368e557c738cba0892fa8b4f25cff0bbdf9d7f1b26b2070"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/LICENSES/CC-BY-4.0.txt",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/LICENSES/CC-BY-4.0.txt",
+          "sha256": "b89aeb7c2a164a0576786dd2a8b57f2fb628b23981f0a06bd77e2f99a9befa0f"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/LICENSES/CC0-1.0.txt",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/LICENSES/CC0-1.0.txt",
+          "sha256": "6a573fb2f9082662978cf21fb153096df0a1981deaea7dbc10a11046fe005d9f"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/LICENSES/ISC.txt",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/LICENSES/ISC.txt",
+          "sha256": "f2ec607f67bb0dd3053b49835b02110d5cd0f8eb6da3aac4dc0b142a6b299be9"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/LICENSES/LicenseRef-jsoncpp-public-domain.txt",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/LICENSES/LicenseRef-jsoncpp-public-domain.txt",
+          "sha256": "c8da3722b796121a751f8ea76d9edcad976de2313b23345a895154b448744ee0"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/LICENSES/LicenseRef-Khronos-Free-Use-License-for-Software-and-Documentation.txt",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/LICENSES/LicenseRef-Khronos-Free-Use-License-for-Software-and-Documentation.txt",
+          "sha256": "631caf35cb7a21e2fa4e36617551d72566cc272619003857fe79b82399e8e8fa"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/LICENSES/LicenseRef-KhronosSpecCopyright-WithNormativeWording-v10.txt",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/LICENSES/LicenseRef-KhronosSpecCopyright-WithNormativeWording-v10.txt",
+          "sha256": "50380b5db2e291b35b8ba981b0db7cf210363b38948d14cc3f627355b0c04861"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/LICENSES/MIT.txt",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/LICENSES/MIT.txt",
+          "sha256": "8f25018489d6fe0dec34a352314c38dc146247b7de65735790f4398a92afa84b"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/LICENSES/OFL-1.1-RFN.txt",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/LICENSES/OFL-1.1-RFN.txt",
+          "sha256": "797832eda5ff4360a10fee3be94a3250995e76423b79675c9c44204c37ca492d"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/LICENSES/Unlicense.txt",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/LICENSES/Unlicense.txt",
+          "sha256": "567675401b124cc8ed1095665474a4f04ce1ed44134ee7eec46a691e387a1397"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/LICENSES/WTFPL.txt",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/LICENSES/WTFPL.txt",
+          "sha256": "13d8825a59e5e546d41e8711405d0f335a9934362a47c04a3b4280fa7932dc4a"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/LICENSES/Zlib.txt",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/LICENSES/Zlib.txt",
+          "sha256": "bfb1112d49db5b1daecdfef24bd7e2f3ea0bafb33aa67aa0ab51e2bf8407c03d"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/src/external/jnipp/LICENSE",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/src/external/jnipp/LICENSE",
+          "sha256": "3f46b895fbd843c7abe5b49fa0b699a5093fc8b345940a7c587948c57cc8f270"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/src/external/jsoncpp/AUTHORS",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/src/external/jsoncpp/AUTHORS",
+          "sha256": "0b21b1d9c90421380d30e8b55a02204949cd737535d98bf56076d661816deec4"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/crate/OpenXR-SDK/src/external/jsoncpp/LICENSE",
+          "origin": "published crate archive",
+          "source_path": "OpenXR-SDK/src/external/jsoncpp/LICENSE",
+          "sha256": "cec0db5f6d7ed6b3a72647bd50aed02e13c3377fd44382b96dc2915534c042ad"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/upstream/LICENSE-APACHE",
+          "origin": "https://raw.githubusercontent.com/Ralith/openxrs/eba4c6a75081348a6e6ef77147e05958f34f882a/LICENSE-APACHE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "third_party/cargo/openxr-sys-0.14.0/upstream/LICENSE-MIT",
+          "origin": "https://raw.githubusercontent.com/Ralith/openxrs/eba4c6a75081348a6e6ef77147e05958f34f882a/LICENSE-MIT",
+          "sha256": "ade7464c3862231dee5b9f464b7c9dbd8bec689524aa17f2c21c69760fe594fc"
+        }
+      ]
+    },
+    {
+      "name": "pin-project-lite",
+      "version": "0.2.17",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/taiki-e/pin-project-lite",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/pin-project-lite/0.2.17",
+      "source_revision": "3bdf763446aa78f90e3bdac1ef583e014832ab4c",
+      "notices": [
+        {
+          "path": "third_party/cargo/pin-project-lite-0.2.17/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path": "third_party/cargo/pin-project-lite-0.2.17/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "proc-macro-crate",
+      "version": "3.5.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/bkchr/proc-macro-crate",
+      "authors": [
+        "Bastian Köcher <git@kchr.de>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/proc-macro-crate/3.5.0",
+      "source_revision": "8f3d8b04539f732e09c07907f138a248c8d0eed9",
+      "notices": [
+        {
+          "path": "third_party/cargo/proc-macro-crate-3.5.0/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "8ada45cd9f843acf64e4722ae262c622a2b3b3007c7310ef36ac1061a30f6adb"
+        },
+        {
+          "path": "third_party/cargo/proc-macro-crate-3.5.0/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "proc-macro2",
+      "version": "1.0.107",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/proc-macro2",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>",
+        "Alex Crichton <alex@alexcrichton.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/proc-macro2/1.0.107",
+      "source_revision": "ed8a5497669cd63db33bf24646f261b012bbbc4a",
+      "notices": [
+        {
+          "path": "third_party/cargo/proc-macro2-1.0.107/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/proc-macro2-1.0.107/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "quote",
+      "version": "1.0.47",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/quote",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/quote/1.0.47",
+      "source_revision": "723dcb47d3f0ddc896e17287c8a8d3f2ea2317d5",
+      "notices": [
+        {
+          "path": "third_party/cargo/quote-1.0.47/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/quote-1.0.47/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "r-efi",
+      "version": "6.0.0",
+      "license": "MIT OR Apache-2.0 OR LGPL-2.1-or-later",
+      "repository": "https://github.com/r-efi/r-efi",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/r-efi/6.0.0",
+      "source_revision": "7e1b0322d31d625f81a5656096330934f9cd835d",
+      "notices": [
+        {
+          "path": "third_party/cargo/r-efi-6.0.0/crate/AUTHORS",
+          "origin": "published crate archive",
+          "source_path": "AUTHORS",
+          "sha256": "d027e91dbc9cdbb2f1190068e498bd6b61cff022b6a032b191021ba658d96111"
+        }
+      ]
+    },
+    {
+      "name": "rustc_version",
+      "version": "0.4.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/djc/rustc-version-rs",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/rustc_version/0.4.1",
+      "source_revision": "eeca449cca83e24150e46739e797aa82e9142809",
+      "notices": [
+        {
+          "path": "third_party/cargo/rustc_version-0.4.1/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/rustc_version-0.4.1/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "c9a75f18b9ab2927829a208fc6aa2cf4e63b8420887ba29cdb265d6619ae82d5"
+        }
+      ]
+    },
+    {
+      "name": "rustversion",
+      "version": "1.0.23",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/rustversion",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/rustversion/1.0.23",
+      "source_revision": "3a7c76605450b9a7299c6502a421909de9126a59",
+      "notices": [
+        {
+          "path": "third_party/cargo/rustversion-1.0.23/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/rustversion-1.0.23/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "same-file",
+      "version": "1.0.6",
+      "license": "Unlicense/MIT",
+      "repository": "https://github.com/BurntSushi/same-file",
+      "authors": [
+        "Andrew Gallant <jamslam@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/same-file/1.0.6",
+      "source_revision": "5799cd323b8eefd17a089c950dac113f66c89c9e",
+      "notices": [
+        {
+          "path": "third_party/cargo/same-file-1.0.6/crate/COPYING",
+          "origin": "published crate archive",
+          "source_path": "COPYING",
+          "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f"
+        },
+        {
+          "path": "third_party/cargo/same-file-1.0.6/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "cb3c929a05e6cbc9de9ab06a4c57eeb60ca8c724bef6c138c87d3a577e27aa14"
+        },
+        {
+          "path": "third_party/cargo/same-file-1.0.6/crate/UNLICENSE",
+          "origin": "published crate archive",
+          "source_path": "UNLICENSE",
+          "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c"
+        }
+      ]
+    },
+    {
+      "name": "semver",
+      "version": "1.0.28",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/semver",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/semver/1.0.28",
+      "source_revision": "7625c7aa3f0e8ba21e099d1765bcebcb72aa8816",
+      "notices": [
+        {
+          "path": "third_party/cargo/semver-1.0.28/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/semver-1.0.28/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "serde",
+      "version": "1.0.229",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/serde-rs/serde",
+      "authors": [
+        "Erick Tryzelaar <erick.tryzelaar@gmail.com>",
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/serde/1.0.229",
+      "source_revision": "7fc3b4c30c94f73a96ebd1553f2b090d928fc3a8",
+      "notices": [
+        {
+          "path": "third_party/cargo/serde-1.0.229/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/serde-1.0.229/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "serde_core",
+      "version": "1.0.229",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/serde-rs/serde",
+      "authors": [
+        "Erick Tryzelaar <erick.tryzelaar@gmail.com>",
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/serde_core/1.0.229",
+      "source_revision": "7fc3b4c30c94f73a96ebd1553f2b090d928fc3a8",
+      "notices": [
+        {
+          "path": "third_party/cargo/serde_core-1.0.229/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/serde_core-1.0.229/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "serde_derive",
+      "version": "1.0.229",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/serde-rs/serde",
+      "authors": [
+        "Erick Tryzelaar <erick.tryzelaar@gmail.com>",
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/serde_derive/1.0.229",
+      "source_revision": "7fc3b4c30c94f73a96ebd1553f2b090d928fc3a8",
+      "notices": [
+        {
+          "path": "third_party/cargo/serde_derive-1.0.229/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/serde_derive-1.0.229/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "serde_json",
+      "version": "1.0.154",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/serde-rs/json",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/serde_json/1.0.154",
+      "source_revision": "20572a6d066958542d79cdd6cf1a7cd9f0c8e1f8",
+      "notices": [
+        {
+          "path": "third_party/cargo/serde_json-1.0.154/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/serde_json-1.0.154/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "shlex",
+      "version": "2.0.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/comex/rust-shlex",
+      "authors": [
+        "comex <comexk@gmail.com>",
+        "Fenhl <fenhl@fenhl.net>",
+        "Adrian Taylor <adetaylor@chromium.org>",
+        "Alex Touchet <alextouchet@outlook.com>",
+        "Daniel Parks <dp+git@oxidized.org>",
+        "Garrett Berg <googberg@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/shlex/2.0.1",
+      "source_revision": "e82b1411beb7c92871c2c078c9ab415bbcf207ef",
+      "notices": [
+        {
+          "path": "third_party/cargo/shlex-2.0.1/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "553fffcd9b1cb158bc3e9edc35da85ca5c3b3d7d2e61c883ebcfa8a65814b583"
+        },
+        {
+          "path": "third_party/cargo/shlex-2.0.1/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "4455bf75a91154108304cb283e0fea9948c14f13e20d60887cf2552449dea3b1"
+        }
+      ]
+    },
+    {
+      "name": "simd_cesu8",
+      "version": "1.2.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/seancroach/simd_cesu8",
+      "authors": [
+        "Sean C. Roach <me@seancroach.dev>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/simd_cesu8/1.2.0",
+      "source_revision": "b7977cfbebc962b6fa68969bac9c863ae55a8233",
+      "notices": [
+        {
+          "path": "third_party/cargo/simd_cesu8-1.2.0/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/simd_cesu8-1.2.0/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "simdutf8",
+      "version": "0.1.5",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rusticstuff/simdutf8",
+      "authors": [
+        "Hans Kratz <hans@appfour.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/simdutf8/0.1.5",
+      "source_revision": "87ee8d9d20b849eae1974a82b248ee6fe7491bcc",
+      "notices": [
+        {
+          "path": "third_party/cargo/simdutf8-0.1.5/crate/LICENSE-Apache",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-Apache",
+          "sha256": "0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9"
+        },
+        {
+          "path": "third_party/cargo/simdutf8-0.1.5/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "1847e0e0698142ed4347c1441a9fa81c8fbddd44b1d8bbcd5e3647f991759d7f"
+        }
+      ]
+    },
+    {
+      "name": "slab",
+      "version": "0.4.12",
+      "license": "MIT",
+      "repository": "https://github.com/tokio-rs/slab",
+      "authors": [
+        "Carl Lerche <me@carllerche.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/slab/0.4.12",
+      "source_revision": "a1e4346070a48c936d808de75191dee5d01e433c",
+      "notices": [
+        {
+          "path": "third_party/cargo/slab-0.4.12/crate/LICENSE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE",
+          "sha256": "8ce0830173fdac609dfb4ea603fdc002c2f4af0dc9b1a005653f5da9cf534b18"
+        }
+      ]
+    },
+    {
+      "name": "slotmap",
+      "version": "1.1.1",
+      "license": "Zlib",
+      "repository": "https://github.com/orlp/slotmap",
+      "authors": [
+        "Orson Peters <orsonpeters@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/slotmap/1.1.1",
+      "source_revision": "2d56154b9b628f7d7a506f24ebc4f55a13ec8fed",
+      "notices": [
+        {
+          "path": "third_party/cargo/slotmap-1.1.1/crate/LICENSE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE",
+          "sha256": "6cec81441b2ab2b5090954c1fb5d0bcca81b86487b5849061fa8952d20ef67d4"
+        }
+      ]
+    },
+    {
+      "name": "syn",
+      "version": "2.0.119",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/syn",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/syn/2.0.119",
+      "source_revision": "3295f9e9841785ac88a5e558c884854d5fb7d67f",
+      "notices": [
+        {
+          "path": "third_party/cargo/syn-2.0.119/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/syn-2.0.119/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "syn",
+      "version": "3.0.9",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/syn",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/syn/3.0.9",
+      "source_revision": "7c44a5565b4421035101cc16184e9af08ab5fc77",
+      "notices": [
+        {
+          "path": "third_party/cargo/syn-3.0.9/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/syn-3.0.9/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "thiserror",
+      "version": "1.0.69",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/thiserror",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/thiserror/1.0.69",
+      "source_revision": "41938bd3a03a70d34ed8e53d99c89c770c7c9c41",
+      "notices": [
+        {
+          "path": "third_party/cargo/thiserror-1.0.69/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/thiserror-1.0.69/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "thiserror",
+      "version": "2.0.21",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/thiserror",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/thiserror/2.0.21",
+      "source_revision": "b1827ee06f81a7d7f954e676771e19a97f9f8e3b",
+      "notices": [
+        {
+          "path": "third_party/cargo/thiserror-2.0.21/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/thiserror-2.0.21/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "thiserror-impl",
+      "version": "1.0.69",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/thiserror",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/thiserror-impl/1.0.69",
+      "source_revision": "41938bd3a03a70d34ed8e53d99c89c770c7c9c41",
+      "notices": [
+        {
+          "path": "third_party/cargo/thiserror-impl-1.0.69/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/thiserror-impl-1.0.69/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "thiserror-impl",
+      "version": "2.0.21",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/thiserror",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/thiserror-impl/2.0.21",
+      "source_revision": "b1827ee06f81a7d7f954e676771e19a97f9f8e3b",
+      "notices": [
+        {
+          "path": "third_party/cargo/thiserror-impl-2.0.21/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/thiserror-impl-2.0.21/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "toml_datetime",
+      "version": "1.1.3+spec-1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/toml-rs/toml",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/toml_datetime/1.1.3+spec-1.1.0",
+      "source_revision": "563cb1a5d133e39d1008d4d4148ef35d3bba379f",
+      "notices": [
+        {
+          "path": "third_party/cargo/toml_datetime-1.1.3+spec-1.1.0/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe"
+        },
+        {
+          "path": "third_party/cargo/toml_datetime-1.1.3+spec-1.1.0/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+        }
+      ]
+    },
+    {
+      "name": "toml_edit",
+      "version": "0.25.19+spec-1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/toml-rs/toml",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/toml_edit/0.25.19+spec-1.1.0",
+      "source_revision": "563cb1a5d133e39d1008d4d4148ef35d3bba379f",
+      "notices": [
+        {
+          "path": "third_party/cargo/toml_edit-0.25.19+spec-1.1.0/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe"
+        },
+        {
+          "path": "third_party/cargo/toml_edit-0.25.19+spec-1.1.0/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+        }
+      ]
+    },
+    {
+      "name": "toml_parser",
+      "version": "1.1.5+spec-1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/toml-rs/toml",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/toml_parser/1.1.5+spec-1.1.0",
+      "source_revision": "ceac6e4412420d5a5c19e4f7293ad005cf1a31b2",
+      "notices": [
+        {
+          "path": "third_party/cargo/toml_parser-1.1.5+spec-1.1.0/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe"
+        },
+        {
+          "path": "third_party/cargo/toml_parser-1.1.5+spec-1.1.0/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+        }
+      ]
+    },
+    {
+      "name": "unicode-ident",
+      "version": "1.0.27",
+      "license": "(MIT OR Apache-2.0) AND Unicode-3.0",
+      "repository": "https://github.com/dtolnay/unicode-ident",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/unicode-ident/1.0.27",
+      "source_revision": "c1ac3afb721f3cea6527bc2255340a04d0de3ca0",
+      "notices": [
+        {
+          "path": "third_party/cargo/unicode-ident-1.0.27/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/cargo/unicode-ident-1.0.27/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "path": "third_party/cargo/unicode-ident-1.0.27/crate/LICENSE-UNICODE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-UNICODE",
+          "sha256": "f7db81051789b729fea528a63ec4c938fdcb93d9d61d97dc8cc2e9df6d47f2a1"
+        }
+      ]
+    },
+    {
+      "name": "version_check",
+      "version": "0.9.5",
+      "license": "MIT/Apache-2.0",
+      "repository": "https://github.com/SergioBenitez/version_check",
+      "authors": [
+        "Sergio Benitez <sb@sergio.bz>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/version_check/0.9.5",
+      "source_revision": "d77ef9f27cc336719b2d839d09ee6635dd22f758",
+      "notices": [
+        {
+          "path": "third_party/cargo/version_check-0.9.5/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/version_check-0.9.5/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "b7e650f3fce5c53249d1cdc608b54df156a97edd636cf9d23498d0cfe7aec63e"
+        }
+      ]
+    },
+    {
+      "name": "walkdir",
+      "version": "2.5.0",
+      "license": "Unlicense/MIT",
+      "repository": "https://github.com/BurntSushi/walkdir",
+      "authors": [
+        "Andrew Gallant <jamslam@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/walkdir/2.5.0",
+      "source_revision": "4f26be4d450910916ea11533b2efc52b9a6483bc",
+      "notices": [
+        {
+          "path": "third_party/cargo/walkdir-2.5.0/crate/COPYING",
+          "origin": "published crate archive",
+          "source_path": "COPYING",
+          "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f"
+        },
+        {
+          "path": "third_party/cargo/walkdir-2.5.0/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+        },
+        {
+          "path": "third_party/cargo/walkdir-2.5.0/crate/UNLICENSE",
+          "origin": "published crate archive",
+          "source_path": "UNLICENSE",
+          "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c"
+        }
+      ]
+    },
+    {
+      "name": "wasm-bindgen",
+      "version": "0.2.130",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/wasm-bindgen/wasm-bindgen",
+      "authors": [
+        "The wasm-bindgen Developers"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/wasm-bindgen/0.2.130",
+      "source_revision": "c93b8ae848d4d9e6beaeaf9516e18a7cadd818a2",
+      "notices": [
+        {
+          "path": "third_party/cargo/wasm-bindgen-0.2.130/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/wasm-bindgen-0.2.130/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        }
+      ]
+    },
+    {
+      "name": "wasm-bindgen-macro",
+      "version": "0.2.130",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro",
+      "authors": [
+        "The wasm-bindgen Developers"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/wasm-bindgen-macro/0.2.130",
+      "source_revision": "c93b8ae848d4d9e6beaeaf9516e18a7cadd818a2",
+      "notices": [
+        {
+          "path": "third_party/cargo/wasm-bindgen-macro-0.2.130/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/wasm-bindgen-macro-0.2.130/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        }
+      ]
+    },
+    {
+      "name": "wasm-bindgen-macro-support",
+      "version": "0.2.130",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support",
+      "authors": [
+        "The wasm-bindgen Developers"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/wasm-bindgen-macro-support/0.2.130",
+      "source_revision": "c93b8ae848d4d9e6beaeaf9516e18a7cadd818a2",
+      "notices": [
+        {
+          "path": "third_party/cargo/wasm-bindgen-macro-support-0.2.130/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/wasm-bindgen-macro-support-0.2.130/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        }
+      ]
+    },
+    {
+      "name": "wasm-bindgen-shared",
+      "version": "0.2.130",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared",
+      "authors": [
+        "The wasm-bindgen Developers"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/wasm-bindgen-shared/0.2.130",
+      "source_revision": "c93b8ae848d4d9e6beaeaf9516e18a7cadd818a2",
+      "notices": [
+        {
+          "path": "third_party/cargo/wasm-bindgen-shared-0.2.130/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/wasm-bindgen-shared-0.2.130/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        }
+      ]
+    },
+    {
+      "name": "web-sys",
+      "version": "0.3.107",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/web-sys",
+      "authors": [
+        "The wasm-bindgen Developers"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/web-sys/0.3.107",
+      "source_revision": "c93b8ae848d4d9e6beaeaf9516e18a7cadd818a2",
+      "notices": [
+        {
+          "path": "third_party/cargo/web-sys-0.3.107/crate/LICENSE-APACHE",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/cargo/web-sys-0.3.107/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        }
+      ]
+    },
+    {
+      "name": "winapi-util",
+      "version": "0.1.11",
+      "license": "Unlicense OR MIT",
+      "repository": "https://github.com/BurntSushi/winapi-util",
+      "authors": [
+        "Andrew Gallant <jamslam@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/winapi-util/0.1.11",
+      "source_revision": "803874c57dc1f10ecd42f7c86d9de72f53818432",
+      "notices": [
+        {
+          "path": "third_party/cargo/winapi-util-0.1.11/crate/COPYING",
+          "origin": "published crate archive",
+          "source_path": "COPYING",
+          "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f"
+        },
+        {
+          "path": "third_party/cargo/winapi-util-0.1.11/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "cb3c929a05e6cbc9de9ab06a4c57eeb60ca8c724bef6c138c87d3a577e27aa14"
+        },
+        {
+          "path": "third_party/cargo/winapi-util-0.1.11/crate/UNLICENSE",
+          "origin": "published crate archive",
+          "source_path": "UNLICENSE",
+          "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c"
+        }
+      ]
+    },
+    {
+      "name": "windows-link",
+      "version": "0.2.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/windows-link/0.2.1",
+      "source_revision": "d468916ac27a36fb8a12bafc1bf5c0ec2fe92238",
+      "notices": [
+        {
+          "path": "third_party/cargo/windows-link-0.2.1/crate/license-apache-2.0",
+          "origin": "published crate archive",
+          "source_path": "license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/cargo/windows-link-0.2.1/crate/license-mit",
+          "origin": "published crate archive",
+          "source_path": "license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows-sys",
+      "version": "0.45.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "authors": [
+        "Microsoft"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/windows-sys/0.45.0",
+      "source_revision": "ddf5ebbaea8c2377cd604a3a12b9828071f16367",
+      "notices": [
+        {
+          "path": "third_party/cargo/windows-sys-0.45.0/crate/license-apache-2.0",
+          "origin": "published crate archive",
+          "source_path": "license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/cargo/windows-sys-0.45.0/crate/license-mit",
+          "origin": "published crate archive",
+          "source_path": "license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows-sys",
+      "version": "0.61.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/windows-sys/0.61.2",
+      "source_revision": "32c3144490c016fe496a0aed769bce60987a2e9d",
+      "notices": [
+        {
+          "path": "third_party/cargo/windows-sys-0.61.2/crate/license-apache-2.0",
+          "origin": "published crate archive",
+          "source_path": "license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/cargo/windows-sys-0.61.2/crate/license-mit",
+          "origin": "published crate archive",
+          "source_path": "license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows-targets",
+      "version": "0.42.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "authors": [
+        "Microsoft"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/windows-targets/0.42.2",
+      "source_revision": "00fe13a47c3cdce3287069be671aaa3c273f1e0a",
+      "notices": [
+        {
+          "path": "third_party/cargo/windows-targets-0.42.2/crate/license-apache-2.0",
+          "origin": "published crate archive",
+          "source_path": "license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/cargo/windows-targets-0.42.2/crate/license-mit",
+          "origin": "published crate archive",
+          "source_path": "license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows_aarch64_gnullvm",
+      "version": "0.42.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "authors": [
+        "Microsoft"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/windows_aarch64_gnullvm/0.42.2",
+      "source_revision": "00fe13a47c3cdce3287069be671aaa3c273f1e0a",
+      "notices": [
+        {
+          "path": "third_party/cargo/windows_aarch64_gnullvm-0.42.2/crate/license-apache-2.0",
+          "origin": "published crate archive",
+          "source_path": "license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/cargo/windows_aarch64_gnullvm-0.42.2/crate/license-mit",
+          "origin": "published crate archive",
+          "source_path": "license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows_aarch64_msvc",
+      "version": "0.42.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "authors": [
+        "Microsoft"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/windows_aarch64_msvc/0.42.2",
+      "source_revision": "00fe13a47c3cdce3287069be671aaa3c273f1e0a",
+      "notices": [
+        {
+          "path": "third_party/cargo/windows_aarch64_msvc-0.42.2/crate/license-apache-2.0",
+          "origin": "published crate archive",
+          "source_path": "license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/cargo/windows_aarch64_msvc-0.42.2/crate/license-mit",
+          "origin": "published crate archive",
+          "source_path": "license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows_i686_gnu",
+      "version": "0.42.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "authors": [
+        "Microsoft"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/windows_i686_gnu/0.42.2",
+      "source_revision": "00fe13a47c3cdce3287069be671aaa3c273f1e0a",
+      "notices": [
+        {
+          "path": "third_party/cargo/windows_i686_gnu-0.42.2/crate/license-apache-2.0",
+          "origin": "published crate archive",
+          "source_path": "license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/cargo/windows_i686_gnu-0.42.2/crate/license-mit",
+          "origin": "published crate archive",
+          "source_path": "license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows_i686_msvc",
+      "version": "0.42.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "authors": [
+        "Microsoft"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/windows_i686_msvc/0.42.2",
+      "source_revision": "00fe13a47c3cdce3287069be671aaa3c273f1e0a",
+      "notices": [
+        {
+          "path": "third_party/cargo/windows_i686_msvc-0.42.2/crate/license-apache-2.0",
+          "origin": "published crate archive",
+          "source_path": "license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/cargo/windows_i686_msvc-0.42.2/crate/license-mit",
+          "origin": "published crate archive",
+          "source_path": "license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows_x86_64_gnu",
+      "version": "0.42.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "authors": [
+        "Microsoft"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/windows_x86_64_gnu/0.42.2",
+      "source_revision": "00fe13a47c3cdce3287069be671aaa3c273f1e0a",
+      "notices": [
+        {
+          "path": "third_party/cargo/windows_x86_64_gnu-0.42.2/crate/license-apache-2.0",
+          "origin": "published crate archive",
+          "source_path": "license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/cargo/windows_x86_64_gnu-0.42.2/crate/license-mit",
+          "origin": "published crate archive",
+          "source_path": "license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows_x86_64_gnullvm",
+      "version": "0.42.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "authors": [
+        "Microsoft"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/windows_x86_64_gnullvm/0.42.2",
+      "source_revision": "00fe13a47c3cdce3287069be671aaa3c273f1e0a",
+      "notices": [
+        {
+          "path": "third_party/cargo/windows_x86_64_gnullvm-0.42.2/crate/license-apache-2.0",
+          "origin": "published crate archive",
+          "source_path": "license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/cargo/windows_x86_64_gnullvm-0.42.2/crate/license-mit",
+          "origin": "published crate archive",
+          "source_path": "license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows_x86_64_msvc",
+      "version": "0.42.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "authors": [
+        "Microsoft"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/windows_x86_64_msvc/0.42.2",
+      "source_revision": "00fe13a47c3cdce3287069be671aaa3c273f1e0a",
+      "notices": [
+        {
+          "path": "third_party/cargo/windows_x86_64_msvc-0.42.2/crate/license-apache-2.0",
+          "origin": "published crate archive",
+          "source_path": "license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/cargo/windows_x86_64_msvc-0.42.2/crate/license-mit",
+          "origin": "published crate archive",
+          "source_path": "license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "winnow",
+      "version": "1.0.5",
+      "license": "MIT",
+      "repository": "https://github.com/winnow-rs/winnow",
+      "authors": [],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/winnow/1.0.5",
+      "source_revision": "21b3ab2535a675768a170a851efda83253b9eb21",
+      "notices": [
+        {
+          "path": "third_party/cargo/winnow-1.0.5/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "cb5aedb296c5246d1f22e9099f925a65146f9f0d6b4eebba97fd27a6cdbbab2d"
+        }
+      ]
+    },
+    {
+      "name": "zmij",
+      "version": "1.0.23",
+      "license": "MIT",
+      "repository": "https://github.com/dtolnay/zmij",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "source": "Cargo dependency graph",
+      "crate_url": "https://crates.io/crates/zmij/1.0.23",
+      "source_revision": "7b7cc48b58028e8af7be87e94c0c1c8936f1a57c",
+      "notices": [
+        {
+          "path": "third_party/cargo/zmij-1.0.23/crate/LICENSE-MIT",
+          "origin": "published crate archive",
+          "source_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "openxr_loader_for_android",
+      "version": "1.1.65",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/KhronosGroup/OpenXR-SDK-Source",
+      "source": "separately packaged Android OpenXR loader AAR",
+      "artifact": "org.khronos.openxr:openxr_loader_for_android:1.1.65",
+      "aar_sha256": "a298c326085b09181c85235fb04d37510939bd30938ed4322c093c09780e8643",
+      "notices": [
+        {
+          "path": "third_party/openxr-loader-1.1.65/META-INF/LICENSE",
+          "origin": "AAR:META-INF/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ]
+    }
+  ]
+}

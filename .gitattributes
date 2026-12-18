@@ -1,0 +1,6 @@
+* text=auto
+*.cmd text eol=crlf
+*.rs text eol=lf
+*.toml text eol=lf
+*.lock text eol=lf
+third_party/** -text

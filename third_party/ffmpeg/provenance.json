@@ -1,0 +1,24 @@
+{
+  "supplier": "BtbN/FFmpeg-Builds",
+  "release": "autobuild-2026-11-06-12-50",
+  "asset": "ffmpeg-n9.0.2-47-gb204e94e90-win64-lgpl-shared-9.0.zip",
+  "downloadUrl": "https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-11-06-12-50/ffmpeg-n9.0.2-47-gb204e94e90-win64-lgpl-shared-9.0.zip",
+  "archiveSha256": "8e83cbb02c058677319058cdbd05dfb1871bf263af4f9e8fb104199378fe78ee",
+  "sha256Source": "https://github.com/BtbN/FFmpeg-Builds/releases/tag/autobuild-2026-11-06-12-50 (GitHub asset digest)",
+  "executableSha256": "e00855913b0a2c6e0aa8afe7cd38e5fe3e728ea8f6d8bde45d1d9213e7725b8d",
+  "sourceRepository": "https://github.com/FFmpeg/FFmpeg",
+  "ffmpegRevision": "b204e94e90fca64045e9ca7dd44c65678c7eb29e",
+  "buildRecipes": "https://github.com/BtbN/FFmpeg-Builds/tree/c63bb308a1de656b425c132a8102f8fd5389afc5",
+  "reportedLicense": "LGPL-3.0-or-later",
+  "upstreamRetention": "Dated daily releases are retained for 14 days; preserve the verified local cache. A future replacement needs a separately reviewed pin.",
+  "sharedBinaryHashes": {
+    "avcodec-63.dll": "2b115e2a1e75d5214063fd0df6adade6a42dc6566c06906036c091a5a8706373",
+    "avdevice-63.dll": "1e802cc1cbf95c59a4d36d2e485a7c16e7eaccfc36f4410715429a23f1560046",
+    "avfilter-12.dll": "b58dbc672b1088a74282d9928c92469c4f611f81aa87ff2b3e15ecef38e59a05",
+    "avformat-63.dll": "58cd92108d37f2851dd8a7ef21657ff3af6e3b13fa0331407f0965813916002d",
+    "avutil-61.dll": "25a724cb0a4a5be85102545408d4b0e6072cfac04effc89d6a4c947b7d3e38cc",
+    "swresample-7.dll": "64d9a6a7f6976a8a606ffc4c2618b3862fb14eb1ead578d8d4ee4a9d3ba2b405",
+    "swscale-10.dll": "b295c6810cf176950103204924ddbb51c1e93f05aa2d764a828a3d003e350796"
+  },
+  "distribution": "External LGPL shared process. The OpenStreamXR Rust executable does not link libav*. DLLs must stay beside ffmpeg.exe."
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "source_repository": "https://github.com/alvr-org/ALVR",
+  "source_revision": "a9f6542fa507a841f40ab4f3fcb531427cd02550",
+  "retrieved_utc": "2026-11-06T16:26:59.948232+00:00",
+  "scope": "External license texts and asset/build-input hashes; not an APK inclusion or complete binary/source provenance audit.",
+  "entries": [
+    {
+      "id": "alvr-ubuntu-font",
+      "package": "alvr_graphics",
+      "license": "Ubuntu Font Licence 1.0",
+      "source_revision": "a9f6542fa507a841f40ab4f3fcb531427cd02550",
+      "assets": [
+        {
+          "path": "alvr/graphics/resources/Ubuntu-Medium.ttf",
+          "sha256": "0d685f51c3bc394f02c8c218565ba423972cfb35c2542871e0a4ac0c3a0c16a6"
+        }
+      ],
+      "notices": [
+        {
+          "path": "Ubuntu-Font-Licence-1.0.txt",
+          "sha256": "2f0015108d68627bd788d313f529c21ff4da2c2c42a5e1f3883acc83480f9002",
+          "source_url": "https://raw.githubusercontent.com/google/fonts/90abd17b4f97671435798b6147b698aa9087612f/ufl/ubuntu/UFL.txt",
+          "copy": "verbatim official google/fonts HTTP response at pinned revision"
+        },
+        {
+          "path": "Ubuntu-Medium-attribution.txt",
+          "sha256": "2b29f278a80ee93a78fd395dff8f7cb3f816ab703b9451632de57ea9d01e2cb3",
+          "source_url": "https://github.com/alvr-org/ALVR/blob/a9f6542fa507a841f40ab4f3fcb531427cd02550/alvr/graphics/resources/Ubuntu-Medium.ttf",
+          "copy": "font name-table field characters retained as UTF-8 lines; original record hashes below"
+        }
+      ],
+      "font_name_records": [
+        {
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "name_id": 0,
+          "text": "Copyright 2011 Canonical Ltd.  Licensed under the Ubuntu Font Licence 1.0",
+          "source_record_sha256": "2a2d6a187a03d4b10663895b18fac576a601149a5479204ddab2d4880e3a5961"
+        },
+        {
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "name_id": 1,
+          "text": "Ubuntu Medium",
+          "source_record_sha256": "9d66c54515138fb24ebfc767c9c074c4620f351e0027805add109d9520cb293a"
+        },
+        {
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "name_id": 2,
+          "text": "Regular",
+          "source_record_sha256": "603c8beb99ba70976ff530c83dc90c83681fbf947e23c6a7cf60f7f4e46a5334"
+        },
+        {
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "name_id": 5,
+          "text": "0.83",
+          "source_record_sha256": "bad8fd910a9428c347e14ae5c60d75afdaa6992c139d55018276e4756a319a6c"
+        }
+      ],
+      "authoritative_license_page": "https://canonical.com/legal/font-licence"
+    },
+    {
+      "id": "openvr-build-inputs",
+      "package": "alvr_server_openvr",
+      "license": "BSD-3-Clause (Valve)",
+      "source_revision": "a9f6542fa507a841f40ab4f3fcb531427cd02550",
+      "submodule_revision": "4c85abcb7f7f1f02adaf3812018c99fc593bc341",
+      "assets": [
+        {
+          "path": "openvr/LICENSE",
+          "sha256": "9e6d1480fb68e86ceafed312f7e67dadcdc2a99b350b710d624b8f0f0f1a2329",
+          "canonical_source_url": "https://raw.githubusercontent.com/ValveSoftware/openvr/4c85abcb7f7f1f02adaf3812018c99fc593bc341/LICENSE",
+          "canonical_sha256": "f56ff606104d4ef18e617921a75c73ad73b5a1a1d70c69590c29de16919e04ad",
+          "sha256_variants": [
+            "f56ff606104d4ef18e617921a75c73ad73b5a1a1d70c69590c29de16919e04ad"
+          ],
+          "variant_explanation": "Explicitly verified canonical LF bytes and source-cache CRLF bytes; collector compares exact hashes without normalizing inputs."
+        },
+        {
+          "path": "openvr/headers/openvr_driver.h",
+          "sha256": "f3ba82c8a690f708fbf4bbaf03ba3103b9b1cf4f1defb12cda67d18a7e9dc97b",
+          "canonical_source_url": "https://raw.githubusercontent.com/ValveSoftware/openvr/4c85abcb7f7f1f02adaf3812018c99fc593bc341/headers/openvr_driver.h",
+          "canonical_sha256": "fb8de5106bc21ca10d20288b950248128ab060eba7101d037462fdb4583bae71",
+          "sha256_variants": [
+            "fb8de5106bc21ca10d20288b950248128ab060eba7101d037462fdb4583bae71"
+          ],
+          "variant_explanation": "Explicitly verified canonical LF bytes and source-cache CRLF bytes; collector compares exact hashes without normalizing inputs."
+        },
+        {
+          "path": "openvr/headers/openvr.h",
+          "sha256": "a8987c0c8cefe0cc69c158db3eca3fc392151f4ee597e9f55b07b9f8cebc1a34",
+          "canonical_source_url": "https://raw.githubusercontent.com/ValveSoftware/openvr/4c85abcb7f7f1f02adaf3812018c99fc593bc341/headers/openvr.h",
+          "canonical_sha256": "fb687a49ffc070485dcc883c1f66afb4bdce06763eb6bfedef57f46a9d426448",
+          "sha256_variants": [
+            "fb687a49ffc070485dcc883c1f66afb4bdce06763eb6bfedef57f46a9d426448"
+          ],
+          "variant_explanation": "Explicitly verified canonical LF bytes and source-cache CRLF bytes; collector compares exact hashes without normalizing inputs."
+        }
+      ],
+      "notices": [
+        {
+          "path": "OpenVR-LICENSE.txt",
+          "sha256": "9e6d1480fb68e86ceafed312f7e67dadcdc2a99b350b710d624b8f0f0f1a2329",
+          "source_url": "https://raw.githubusercontent.com/ValveSoftware/openvr/4c85abcb7f7f1f02adaf3812018c99fc593bc341/LICENSE",
+          "copy": "verbatim Windows source-cache submodule LICENSE with CRLF; canonical remote has LF",
+          "canonical_remote_sha256": "f56ff606104d4ef18e617921a75c73ad73b5a1a1d70c69590c29de16919e04ad",
+          "canonical_comparison": "identical after CRLF-to-LF conversion only; copied local bytes were not converted"
+        }
+      ],
+      "scope": "Windows server build/linked inputs; full OpenVR library distribution and Android APK inclusion are not audited.",
+      "build_references": [
+        "alvr/server_openvr/build.rs:65",
+        "alvr/server_openvr/build.rs:188-195"
+      ]
+    }
+  ]
+}
